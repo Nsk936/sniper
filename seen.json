@@ -1,5 +1,11 @@
 {
  "seen": {
+  "olx:ro:312935789": 1798053493,
+  "olx:ro:312029424": 1798053491,
+  "olx:ro:310856531": 1798053488,
+  "olx:ua:916607306": 1798053485,
+  "olx:ua:944659393": 1798053482,
+  "olx:ua:944659654": 1798053478,
   "willhaben:795621945": 1798053123,
   "olx:pt:668322604": 1798053121,
   "olx:kz:401038614": 1798053118,
@@ -19993,13 +19999,7 @@
   "willhaben:1839561408": 1797625373,
   "willhaben:1086863930": 1797625370,
   "olx:pt:665245555": 1797625365,
-  "olx:pt:644453135": 1797625363,
-  "olx:pt:668889929": 1797625358,
-  "olx:ua:935704451": 1797625356,
-  "olx:ua:940808481": 1797625354,
-  "olx:ua:938340053": 1797625352,
-  "olx:ro:310862643": 1797625350,
-  "olx:ua:938340572": 1797625001
+  "olx:pt:644453135": 1797625363
  },
  "initialized": [
   "2dehands|1352029-001",
@@ -26349,7 +26349,12 @@
   "ebay:gb": 1798053897.7909598,
   "ebay:it": 1798054305.2662022,
   "ebay:de": 1798054305.2662022,
-  "ebay:fr": 1798054305.2662022
+  "ebay:fr": 1798054305.2662022,
+  "ebayend:fr": 1798055937.7954934,
+  "ebayend:de": 1798055937.7954934,
+  "ebayend:gb": 1798055937.7954934,
+  "ebayend:it": 1798055937.7954934,
+  "ebayend:es": 1798055937.7954934
  },
  "rot": {
   "vinted": 18
@@ -26361,10 +26366,10 @@
  "last": {
   "vinted:fr": 1798052857.8949533,
   "vinted:pl": 1798052397.3620524,
-  "vinted:lt": 1798051998.2260442,
-  "vinted:fi": 1798051998.2260442,
+  "vinted:lt": 1798053237.7954934,
+  "vinted:fi": 1798053237.7954934,
   "vinted:co.uk": 1798052397.3620524,
-  "vinted:com": 1798051998.2260442,
+  "vinted:com": 1798053237.7954934,
   "vinted:gr": 1798052397.3620524,
   "vinted:ie": 1798052397.3620524,
   "ebay:fr": 1798051605.2662022,
@@ -26373,59 +26378,53 @@
   "ebay:gb": 1798051197.7909598,
   "ebay:us": 1798051197.7909598,
   "olx:pl": 1792757224.1069632,
-  "olx:ro": 1798052857.8949533,
-  "olx:bg": 1798052857.8949533,
-  "olx:pt": 1798052857.8949533,
-  "olx:ua": 1798052857.8949533,
-  "olx:kz": 1798052857.8949533,
+  "olx:ro": 1798053237.7954934,
+  "olx:bg": 1798053237.7954934,
+  "olx:pt": 1798053237.7954934,
+  "olx:ua": 1798053237.7954934,
+  "olx:kz": 1798053237.7954934,
   "marktplaats": 1792757224.1069632,
   "2dehands": 1792757224.1069632,
   "2ememain": 1792757224.1069632,
-  "willhaben": 1798052857.8949533,
-  "bazos:cz": 1798052857.8949533,
-  "bazos:sk": 1798052857.8949533,
-  "subito": 1798052857.8949533,
-  "ebayend:fr": 1798050231.8806105,
-  "ebayend:de": 1798050231.8806105,
-  "ebayend:gb": 1798050231.8806105,
-  "ebayend:it": 1798050231.8806105,
-  "ebayend:es": 1798050231.8806105
+  "willhaben": 1798053237.7954934,
+  "bazos:cz": 1798053237.7954934,
+  "bazos:sk": 1798053237.7954934,
+  "subito": 1798053237.7954934,
+  "ebayend:fr": 1798053237.7954934,
+  "ebayend:de": 1798053237.7954934,
+  "ebayend:gb": 1798053237.7954934,
+  "ebayend:it": 1798053237.7954934,
+  "ebayend:es": 1798053237.7954934
  },
  "qrot": {
-  "vinted:fr": 244,
-  "vinted:pl": 120,
-  "vinted:lt": 204,
-  "vinted:fi": 180,
-  "vinted:co.uk": 202,
-  "vinted:com": 204,
-  "vinted:gr": 106,
-  "vinted:ie": 220,
+  "vinted:fr": 8,
+  "vinted:pl": 134,
+  "vinted:lt": 218,
+  "vinted:fi": 194,
+  "vinted:co.uk": 216,
+  "vinted:com": 218,
+  "vinted:gr": 120,
+  "vinted:ie": 234,
   "ebay:fr": 135,
   "ebay:de": 115,
   "ebay:it": 95,
   "ebay:gb": 120,
   "ebay:us": 85,
   "olx:pl": 190,
-  "olx:ro": 108,
-  "olx:bg": 108,
-  "olx:pt": 108,
-  "olx:ua": 108,
-  "olx:kz": 108,
+  "olx:ro": 138,
+  "olx:bg": 138,
+  "olx:pt": 138,
+  "olx:ua": 138,
+  "olx:kz": 138,
   "marktplaats": 190,
   "2dehands": 190,
   "2ememain": 190,
-  "willhaben": 266,
-  "bazos:cz": 108,
-  "bazos:sk": 108,
-  "subito": 108
+  "willhaben": 296,
+  "bazos:cz": 138,
+  "bazos:sk": 138,
+  "subito": 138
  },
  "pl": {
-  "ebay:de:v1|138001417660|0": 93.97,
-  "ebay:gb:v1|366898307010|0": 13.501,
-  "ebay:us:v1|820511540891|0": 172.5418,
-  "olx:bg:150200423": 62.0,
-  "olx:bg:140682382": 46.02,
-  "willhaben:1242601562": 55.0,
   "ebay:it:v1|227672305343|0": 102.56,
   "willhaben:1839124975": 29.0,
   "willhaben:1240640541": 15.0,
@@ -31419,15 +31418,15 @@
   "olx:ua:883189558": 14.700000000000001,
   "olx:kz:401038614": 13.6,
   "olx:pt:668322604": 25.0,
-  "willhaben:795621945": 45.0
+  "willhaben:795621945": 45.0,
+  "olx:ua:944659654": 44.1,
+  "olx:ua:944659393": 44.1,
+  "olx:ua:916607306": 30.87,
+  "olx:ro:310856531": 37.0,
+  "olx:ro:312029424": 16.0,
+  "olx:ro:312935789": 30.0
  },
  "fp": {
-  "poloralphlaurenfleecejoggersweatpantsmen|34": "ebay:us:v1|920280418876|0",
-  "vintageralphlaurenpolojeanscosweatshirts|34": "ebay:us:v1|920282091094|0",
-  "chapsralphlaurenvintagenwtmensnavybluequ|43": "ebay:us:v1|336955159918|0",
-  "vtgpoloralphlaurenblaireshirtmenslbluepl|24": "ebay:us:v1|168942357972|0",
-  "vintagepoloralphlaurenpleatedpantsmens36|52": "ebay:us:v1|920281873660|0",
-  "vintagepoloralphlaurenrugbylioncrestolde|60": "ebay:us:v1|327520583962|0",
   "vtg90spoloralphlaurenauthenticdungareesj|47": "ebay:us:v1|198884410307|0",
   "cookingessentials3pcspincesspatulerabate|19": "ebay:fr:v1|307162848471|0",
   "fogessentialsrelaxedsweatpantslightoatme|40": "ebay:us:v1|336955173613|546227513925",
@@ -36421,27 +36420,16 @@
   "niketechfleeces|15": "olx:ua:883189558",
   "niketechfleecenoctaxs139150|14": "olx:kz:401038614",
   "sweatstoneislandpreta|25": "olx:pt:668322604",
-  "vintageralphlaurenblakehemdrotgrloversiz|45": "willhaben:795621945"
+  "vintageralphlaurenblakehemdrotgrloversiz|45": "willhaben:795621945",
+  "nikesportswearrallyjoggerpantsoriginals|44": "olx:ua:944659654",
+  "nikemenssportswearmodernpulloverfrenchte|44": "olx:ua:944659393",
+  "detroitralphlaurenstyleactivejacket|31": "olx:ua:916607306",
+  "adidasaeroreadycostumdesportbaieti1112an|37": "olx:ro:310856531",
+  "manchesterunited202425adidasthirdkitsort|16": "olx:ro:312029424",
+  "bluzdetreningadidasgermaniadfboriginalmr|30": "olx:ro:312935789"
  },
  "digest": [],
  "prices": {
-  "camisola preta stone island": [
-   35.0
-  ],
-  "neu lacoste sport herren": [
-   60.0
-  ],
-  "balltrikotadidas argentinien messi balltrikot": [
-   59.0
-  ],
-  "nike mercurial victory indoor": [
-   30.0
-  ],
-  "nike striped division": [
-   4.7,
-   4.7,
-   4.7
-  ],
   "adidas heat rdy high-waist-sportleggings": [
    32.0,
    32.0,
@@ -36890,84 +36878,10 @@
   "tech fleece nocta": [
    31.4
   ],
-  "balltrikot fantrikot heimtrikot vereinstrikot": [
-   140.0,
-   140.0,
-   140.0
-  ],
-  "nike dunk low ebay": [
-   200.0,
-   200.0,
-   200.0
-  ],
-  "t-shirt nike dark blue": [
-   7.0,
-   7.0,
-   7.0
-  ],
-  "t-shirt nike sportswear preta": [
-   8.0,
-   8.0,
-   8.0
-  ],
-  "nike sportswear air max": [
-   9.5
-  ],
-  "nike sportswear modern hoodie": [
-   14.7
-  ],
-  "nike zip nsw fleece": [
-   12.6,
-   12.6
-  ],
-  "nike sportswear rally jogger": [
-   44.1,
-   44.1,
-   44.1
-  ],
-  "nike sportswear modern pullover": [
-   44.1,
-   44.1,
-   44.1
-  ],
   "nike sportswear swoosh woven": [
    39.9,
    39.9,
    39.9
-  ],
-  "t-shirt nike uomo": [
-   10.0,
-   10.0,
-   10.0
-  ],
-  "stone island cotton stretch": [
-   92.4,
-   92.4,
-   92.4,
-   92.4,
-   92.4,
-   92.4,
-   92.4,
-   92.4,
-   92.4
-  ],
-  "stone island ghost": [
-   78.4,
-   93.7,
-   78.4,
-   93.7,
-   78.4,
-   93.7
-  ],
-  "giacca stone island ghostpiece": [
-   520.0,
-   520.0,
-   520.0
-  ],
-  "hoodies stone island": [
-   100.0,
-   100.0,
-   100.0
   ],
   "adidas adizero bonton": [
    40.0
@@ -36975,447 +36889,11 @@
   "nike dunk panda": [
    55.0
   ],
-  "stone island regenjacke": [
-   120.0,
-   120.0,
-   120.0,
-   120.0
-  ],
-  "stone island sweatjacke": [
-   199.0,
-   199.0,
-   199.0,
-   199.0
-  ],
-  "stone island jacke neuwertig": [
-   300.0,
-   300.0,
-   300.0,
-   300.0
-  ],
-  "stone island puffer": [
-   132.0,
-   132.0,
-   132.0,
-   132.0
-  ],
-  "stone island winterjacke": [
-   550.0,
-   375.0,
-   370.0,
-   550.0,
-   375.0,
-   370.0,
-   550.0,
-   375.0,
-   370.0,
-   550.0,
-   375.0,
-   370.0
-  ],
-  "stone island daunenjacke": [
-   395.0,
-   395.0,
-   395.0,
-   395.0,
-   395.0,
-   395.0,
-   395.0,
-   395.0,
-   395.0,
-   395.0,
-   395.0,
-   395.0
-  ],
-  "stone island nne jacke": [
-   190.0,
-   190.0,
-   190.0,
-   190.0
-  ],
   "nike zoom pegasus turbo": [
    25.0
   ],
-  "nike zoomx vaporfly next": [
-   109.2,
-   109.2,
-   109.2
-  ],
-  "nikelab nsw gyakusou gaiter": [
-   73.5,
-   73.5,
-   73.5
-  ],
-  "nike zoom pegasus gyakusou": [
-   90.0,
-   90.0,
-   90.0
-  ],
-  "pantaloncini gym nike pro": [
-   200.0,
-   200.0,
-   200.0,
-   200.0
-  ],
-  "camisolas rmicas cnicas columbia": [
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
-  "columbia omni-wick": [
-   6.3,
-   10.5,
-   7.4,
-   6.3,
-   10.5,
-   7.4,
-   6.3,
-   10.5,
-   7.4,
-   6.3,
-   10.5,
-   7.4
-  ],
-  "nike black cotton hybrid": [
-   110.0,
-   110.0,
-   110.0
-  ],
-  "nike mind black chrome": [
-   140.0,
-   140.0,
-   140.0,
-   140.0
-  ],
-  "sapatilha bota nike dunk": [
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
-  "nike p-6000 metallic silver": [
-   75.0,
-   75.0,
-   75.0,
-   75.0
-  ],
-  "nike air max joga": [
-   169.0,
-   169.0,
-   169.0,
-   169.0
-  ],
-  "nike dunk low pro": [
-   55.7,
-   200.0,
-   160.0,
-   200.0,
-   160.0,
-   200.0,
-   160.0,
-   200.0,
-   160.0
-  ],
-  "nike silver tag": [
-   11.6,
-   11.6,
-   11.6,
-   11.6
-  ],
-  "nike vintage 90s silver": [
-   6.9,
-   6.9,
-   6.9,
-   6.9
-  ],
-  "tricouri nike dri-fit 128-137": [
-   12.0,
-   12.0,
-   12.0,
-   12.0
-  ],
-  "nike dri fit tank": [
-   11.0,
-   11.0,
-   11.0,
-   11.0
-  ],
-  "top sport nike": [
-   5.0,
-   5.0,
-   5.0,
-   5.0
-  ],
-  "t-shirt nike dri-fit para": [
-   7.0,
-   7.0,
-   7.0,
-   7.0
-  ],
-  "t-shirt nike dri-fit tamanho": [
-   7.0,
-   7.0,
-   7.0,
-   7.0
-  ],
-  "msk sportovn top nike": [
-   14.3,
-   14.3,
-   14.3,
-   14.3
-  ],
-  "pantaloncino nike": [
-   10.0
-  ],
-  "pantaloni sportivi nike dri": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "pantaloni nike dri-fit neri": [
-   12.0,
-   12.0,
-   12.0,
-   12.0
-  ],
-  "stone island garment dyed": [
-   945.0,
-   945.0,
-   945.0,
-   945.0
-  ],
-  "legit stone island crincle": [
-   136.5,
-   136.5,
-   136.5,
-   136.5
-  ],
-  "stone island piumino taglia": [
-   359.0,
-   359.0,
-   359.0,
-   359.0
-  ],
-  "stone island gilet": [
-   350.0,
-   350.0,
-   350.0,
-   350.0
-  ],
-  "piumino stone island": [
-   400.0,
-   400.0,
-   400.0,
-   400.0
-  ],
-  "giacca piumino stone island": [
-   370.0,
-   370.0,
-   370.0,
-   370.0
-  ],
-  "stone island jacket": [
-   300.0,
-   300.0,
-   300.0,
-   300.0
-  ],
-  "polo ralph lauren nike": [
-   2.9,
-   2.9,
-   2.9,
-   2.9
-  ],
-  "stone island knit sweater": [
-   81.9,
-   81.9,
-   81.9,
-   81.9
-  ],
-  "stone island pullover polo": [
-   315.0,
-   252.0,
-   315.0,
-   252.0,
-   315.0,
-   252.0,
-   315.0,
-   252.0
-  ],
-  "armacao culos ralph lauren": [
-   75.0,
-   75.0,
-   75.0
-  ],
-  "bolsa ralph lauren": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "lonsdale fred perry polo": [
-   13.4,
-   13.4,
-   13.4
-  ],
-  "polo ralph lauren windbreaker": [
-   109.2,
-   109.2,
-   109.2
-  ],
-  "harrington polo ralph lauren": [
-   73.5,
-   73.5,
-   73.5,
-   73.5,
-   73.5,
-   73.5
-  ],
   "rugby ralph lauren 31x32": [
    63.0
-  ],
-  "brady polo ralph lauren": [
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0
-  ],
-  "polo ralph lauren stadium": [
-   1186.6,
-   2695.0,
-   560.8,
-   515.9,
-   2895.9,
-   1123.5,
-   478.5,
-   500.0,
-   990.0,
-   1096.6,
-   1186.6,
-   499.0,
-   399.0,
-   1123.5,
-   478.5,
-   1140.1,
-   892.4,
-   2801.9,
-   450.5,
-   1049.1,
-   946.0,
-   2578.3,
-   559.0,
-   1140.1,
-   892.4,
-   1049.1,
-   294.0,
-   294.0,
-   294.0,
-   294.0
-  ],
-  "sale rugby ralph lauren": [
-   9.0,
-   9.0,
-   9.0,
-   9.0
-  ],
-  "ralph lauren rugby w30l32": [
-   8.4,
-   8.4,
-   8.4,
-   8.4
-  ],
-  "ralph lauren rugby": [
-   6.3,
-   6.3,
-   6.3,
-   6.3
-  ],
-  "giacca bomber ralph lauren": [
-   160.0,
-   160.0,
-   160.0
-  ],
-  "giubbotto harrington polo ralph": [
-   100.0,
-   100.0,
-   100.0
-  ],
-  "giacca harrington polo ralph": [
-   80.0,
-   98.0,
-   80.0,
-   98.0,
-   80.0,
-   98.0
-  ],
-  "giubbotto bomber harrington polo": [
-   0.0,
-   0.0,
-   0.0
-  ],
-  "giacca ralph lauren reversibile": [
-   82.0,
-   82.0,
-   82.0
-  ],
-  "giacca ralph lauren harrington": [
-   85.0,
-   85.0,
-   85.0
-  ],
-  "harrington jacket ralph lauren": [
-   100.0,
-   100.0,
-   100.0
-  ],
-  "ralph lauren harrington jacket": [
-   100.0,
-   100.0,
-   100.0
-  ],
-  "uomo armani ralph lauren": [
-   220.0,
-   220.0,
-   220.0,
-   220.0
-  ],
-  "polo maniche lunghe ralph": [
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
-  "rare ralph lauren rugby": [
-   108.0,
-   108.0,
-   108.0,
-   108.0
-  ],
-  "polo vintage fred perry": [
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
-  "polo ralph lauren rugby": [
-   12.6,
-   35.0,
-   139.0,
-   12.6,
-   139.0,
-   12.6,
-   139.0,
-   29.0,
-   12.6,
-   139.0
-  ],
-  "pantaloni essentials fear god": [
-   14.0,
-   14.0,
-   14.0
   ],
   "pantaloni essentials fog rimea": [
    76.0,
@@ -37435,11 +36913,6 @@
    31.5,
    31.5,
    31.5
-  ],
-  "completo essentials fear god": [
-   140.0,
-   140.0,
-   140.0
   ],
   "vand adidas lacoste tennis": [
    110.0,
@@ -37477,17 +36950,6 @@
    5.1,
    5.1
   ],
-  "alo yoga warrior": [
-   105.0,
-   105.0,
-   105.0
-  ],
-  "jacheta trening adidas ajax": [
-   5.0,
-   5.0,
-   5.0,
-   5.0
-  ],
   "tricou adidas aeroready negru": [
    18.0,
    18.0,
@@ -37498,452 +36960,16 @@
    18.0,
    18.0
   ],
-  "bluza adidas fotbal algeria": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
   "bluza adidas marime": [
    26.0,
    26.0,
    26.0,
    26.0
   ],
-  "jambiere adidas aeroready 40-42": [
-   5.8,
-   5.8,
-   5.8,
-   5.8
-  ],
-  "tricou adidas aeroready roz": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "manchester united 2024-25 adidas": [
-   16.0,
-   16.0,
-   16.0,
-   16.0
-  ],
-  "bluz trening adidas germania": [
-   30.0,
-   30.0,
-   30.0,
-   30.0
-  ],
-  "tricou sport adidas alb": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "adidas performance": [
-   7.5,
-   7.5,
-   7.5,
-   7.5
-  ],
-  "raquete padel adidas": [
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
-  "cal adidas 13-14y": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
   "adidas campus original": [
    20.0,
    20.0,
    20.0
-  ],
-  "t-shirt adidas aeroready": [
-   8.0,
-   8.0,
-   8.0,
-   8.0
-  ],
-  "adidas sereno aeroready original": [
-   111.3,
-   111.3,
-   111.3,
-   111.3
-  ],
-  "adidas estro aeroready": [
-   10.5
-  ],
-  "adidas performance full-zip track": [
-   34.9,
-   34.9,
-   34.9,
-   34.9
-  ],
-  "adidas aeroready sereno": [
-   8.4,
-   8.4,
-   8.4,
-   8.4
-  ],
-  "adidas tiro": [
-   7.4,
-   7.4,
-   7.4,
-   7.4
-  ],
-  "adidas performance train essentials": [
-   8.4,
-   8.4,
-   8.4,
-   8.4
-  ],
-  "adidas aeroready primegreen": [
-   10.5,
-   10.5,
-   10.5,
-   10.5
-  ],
-  "celtic adidas": [
-   6.3,
-   10.5,
-   6.3,
-   10.5,
-   6.3,
-   10.5,
-   6.3,
-   10.5
-  ],
-  "adidas 14y": [
-   11.6,
-   11.6,
-   11.6,
-   11.6
-  ],
-  "adidas training essentials maternity": [
-   10.5,
-   10.5,
-   10.5,
-   10.5
-  ],
-  "adidas 11-12": [
-   9.5,
-   9.5,
-   9.5,
-   9.5
-  ],
-  "adidas predator 15-16": [
-   7.4,
-   7.4,
-   7.4,
-   7.4
-  ],
-  "adidas bayern munich aeroready": [
-   8.4,
-   8.4,
-   8.4,
-   8.4
-  ],
-  "adidas predator": [
-   5.4,
-   5.4,
-   5.4,
-   5.4
-  ],
-  "adidas aeroready": [
-   5.1,
-   6.1,
-   10.5,
-   2.0,
-   10.5,
-   10.5,
-   6.8,
-   5.1,
-   6.1,
-   10.5,
-   2.0,
-   10.5,
-   10.5,
-   6.8,
-   5.1,
-   6.1,
-   10.5,
-   2.0,
-   10.5,
-   10.5,
-   6.8,
-   5.1,
-   6.1,
-   10.5,
-   2.0,
-   10.5,
-   10.5,
-   6.8
-  ],
-  "funk tri adidas aeroready": [
-   4.9,
-   4.9,
-   4.9,
-   4.9
-  ],
-  "nsk sportovn kra asy": [
-   2.1,
-   2.1,
-   2.1,
-   2.1
-  ],
-  "kalhoty adidas entrada tmav": [
-   9.0,
-   9.0,
-   9.0,
-   9.0
-  ],
-  "sportovn kra asy ortky": [
-   10.2,
-   10.2,
-   10.2,
-   10.2
-  ],
-  "sportovn mikina adidas aeroready": [
-   6.2,
-   6.2,
-   6.2,
-   6.2
-  ],
-  "sportovn kra asy adidas": [
-   4.1,
-   4.1,
-   4.1,
-   4.1
-  ],
-  "sportovn tri adidas aeroready": [
-   6.6,
-   6.2,
-   6.6,
-   6.2,
-   6.6,
-   6.2,
-   6.6,
-   6.2
-  ],
-  "adidas aeroready modr tri": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "adidas aeroready running primegreen": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "pantaloncino adidas originale": [
-   2.0,
-   2.0,
-   2.0,
-   2.0
-  ],
-  "tshirt adidas originale": [
-   6.0,
-   6.0,
-   6.0,
-   6.0
-  ],
-  "maglia adidas germania jersey": [
-   8.0,
-   8.0,
-   8.0,
-   8.0
-  ],
-  "felpa sportiva adidas aeroready": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "giacca felpa sportiva adidas": [
-   8.0,
-   8.0,
-   8.0,
-   8.0
-  ],
-  "t-shirt sportiva uomo adidas": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "vand sort pantalon scurt": [
-   13.0,
-   13.0,
-   13.0,
-   13.0
-  ],
-  "pantaloni sport adidas climacool": [
-   14.0,
-   14.0,
-   14.0,
-   14.0
-  ],
-  "top desportivo preto adidas": [
-   4.0,
-   4.0,
-   4.0,
-   4.0
-  ],
-  "tshirt adidas climacool": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "adidas vintage star champion": [
-   100.8,
-   100.8,
-   100.8,
-   100.8
-  ],
-  "liverpool adidas home shirt": [
-   189.0,
-   189.0,
-   189.0,
-   189.0,
-   189.0,
-   189.0,
-   189.0
-  ],
-  "pantaloni adidas neri juventus": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "under armour slip speed": [
-   105.0,
-   105.0,
-   105.0,
-   105.0
-  ],
-  "under armour iso-chill s-m": [
-   7.8,
-   7.8,
-   7.8,
-   7.8
-  ],
-  "casaco nike preto": [
-   9.0,
-   9.0,
-   9.0,
-   9.0
-  ],
-  "casaco nike sportswear club": [
-   140.0,
-   140.0,
-   140.0,
-   140.0
-  ],
-  "nike fato treino novo": [
-   140.0,
-   140.0,
-   140.0,
-   140.0,
-   140.0,
-   140.0,
-   140.0,
-   140.0
-  ],
-  "nike casaco": [
-   6.3,
-   6.3,
-   6.3,
-   6.3
-  ],
-  "ralph lauren herren daunenjacke": [
-   280.0
-  ],
-  "polo ralph lauren packable": [
-   179.0,
-   179.0,
-   179.0,
-   179.0,
-   179.0,
-   179.0,
-   179.0
-  ],
-  "ralph lauren polo denim": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
-  "double ralph lauren rrl": [
-   410.0,
-   410.0,
-   410.0,
-   410.0
-  ],
-  "ralph lauren gillet": [
-   99.0,
-   99.0,
-   99.0,
-   99.0
-  ],
-  "gap kleid ralph lauren": [
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "lacoste harrington-jacke herren beige": [
-   79.0,
-   79.0,
-   79.0,
-   79.0
-  ],
-  "lacoste bodywarmer": [
-   85.0,
-   85.0,
-   85.0,
-   85.0
-  ],
-  "lacoste strickjacke herren cardigan": [
-   99.0,
-   99.0,
-   99.0,
-   99.0
-  ],
-  "lacoste daunenwendejacke": [
-   90.0,
-   90.0,
-   90.0,
-   90.0
-  ],
-  "lacoste jacke": [
-   100.0,
-   120.0,
-   90.0,
-   100.0,
-   120.0,
-   90.0,
-   100.0,
-   120.0,
-   90.0,
-   100.0,
-   120.0,
-   90.0
-  ],
-  "columbia herrenjacke neu": [
-   80.0,
-   80.0,
-   80.0,
-   80.0
   ],
   "nike lab city ready": [
    180.0,
@@ -38667,12 +37693,6 @@
    490.0,
    490.0
   ],
-  "ralph lauren puffer": [
-   110.0,
-   110.0,
-   110.0,
-   110.0
-  ],
   "polo ralph lauren woll-kaschmir": [
    170.0,
    170.0,
@@ -38773,16 +37793,6 @@
    40.0,
    40.0,
    40.0
-  ],
-  "vintage lacoste collegejacke": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
   ],
   "vintage lacoste cartbag golftasche": [
    200.0,
@@ -38943,16 +37953,6 @@
    9.0,
    9.0
   ],
-  "adidas original": [
-   7.0,
-   7.0,
-   7.0,
-   7.0,
-   7.0,
-   7.0,
-   7.0,
-   7.0
-  ],
   "camisola sweat adidas": [
    15.0
   ],
@@ -39109,38 +38109,6 @@
   "adidas energy boost esm": [
    17.9
   ],
-  "adidas techfit": [
-   11.4,
-   9.5,
-   6.9,
-   7.4,
-   4.7,
-   3.4,
-   3.4,
-   10.0,
-   15.8,
-   15.8,
-   14.7,
-   8.4,
-   11.4,
-   9.5,
-   6.9,
-   7.4,
-   4.7,
-   3.4,
-   3.4,
-   10.0,
-   4.2,
-   15.8,
-   14.7,
-   8.4,
-   11.4,
-   9.5,
-   6.9,
-   7.4,
-   4.7,
-   3.4
-  ],
   "funk triko adidas techfit": [
    10.2,
    10.2,
@@ -39249,16 +38217,6 @@
    7.0,
    7.0
   ],
-  "camisola adidas sele cia": [
-   89.0,
-   89.0,
-   89.0,
-   89.0,
-   89.0,
-   89.0,
-   89.0,
-   89.0
-  ],
   "casaco jacket running adidas": [
    9.0,
    9.0,
@@ -39360,20 +38318,6 @@
    59.0,
    59.0,
    59.0
-  ],
-  "t-shirt adidas climalite": [
-   5.0,
-   5.0,
-   5.0,
-   5.0,
-   5.0,
-   5.0,
-   5.0,
-   5.0,
-   5.0,
-   5.0,
-   5.0,
-   5.0
   ],
   "pantaloni sportivi tuta adidas": [
    10.0,
@@ -39650,16 +38594,6 @@
    90.0,
    90.0
   ],
-  "pantaloni running nike dri-fit": [
-   12.0,
-   12.0,
-   12.0,
-   12.0,
-   12.0,
-   12.0,
-   12.0,
-   12.0
-  ],
   "under armour valsetz rts": [
    100.0,
    100.0,
@@ -39688,16 +38622,6 @@
    10.0,
    10.0,
    10.0,
-   10.0
-  ],
-  "columbia pfg": [
-   10.3,
-   10.0,
-   10.3,
-   10.0,
-   10.3,
-   10.0,
-   10.3,
    10.0
   ],
   "columbia montrail titan ultra": [
@@ -39874,16 +38798,6 @@
    100.0,
    100.0
   ],
-  "original nike air trainer": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
   "nis usados timo estado": [
    80.0,
    80.0,
@@ -40018,15 +38932,6 @@
    11.6,
    11.6,
    11.6
-  ],
-  "nike sportswear black faux": [
-   70.4,
-   70.4,
-   70.4,
-   70.4,
-   70.4,
-   70.4,
-   70.4
   ],
   "nike big logo nike": [
    9.4,
@@ -40447,16 +39352,6 @@
    240.0,
    240.0
   ],
-  "stone island daunenjacke large": [
-   220.0,
-   220.0,
-   220.0,
-   220.0,
-   220.0,
-   220.0,
-   220.0,
-   220.0
-  ],
   "stone island wollpullover herren": [
    89.0,
    89.0,
@@ -40569,22 +39464,6 @@
    9.5,
    9.5
   ],
-  "ralph lauren wintersport daunenjacke": [
-   75.0
-  ],
-  "polo ralph lauren lederjacke": [
-   600.0,
-   600.0,
-   250.0,
-   600.0,
-   600.0,
-   250.0,
-   600.0,
-   600.0,
-   250.0,
-   600.0,
-   600.0
-  ],
   "set skateboard deck ralph": [
    315.0,
    315.0,
@@ -40658,26 +39537,6 @@
    80.0,
    80.0,
    80.0
-  ],
-  "essentials fear god tracksuit": [
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0
-  ],
-  "fato treino essentials tamanho": [
-   124.0,
-   124.0,
-   124.0,
-   124.0,
-   124.0,
-   124.0,
-   124.0,
-   124.0
   ],
   "cal bombazine essentials modalfa": [
    10.0,
@@ -40762,16 +39621,6 @@
    85.0,
    85.0,
    85.0
-  ],
-  "casado inverno lacoste": [
-   125.0,
-   125.0,
-   125.0,
-   125.0,
-   125.0,
-   125.0,
-   125.0,
-   125.0
   ],
   "polo lacoste": [
    10.0,
@@ -41178,16 +40027,6 @@
    10.0,
    10.0,
    10.0
-  ],
-  "supreme nike varsity jacket": [
-   750.0,
-   750.0,
-   750.0,
-   750.0,
-   750.0,
-   750.0,
-   750.0,
-   750.0
   ],
   "top nike preto vermelho": [
    5.0,
@@ -41634,20 +40473,6 @@
    200.0,
    200.0,
    200.0
-  ],
-  "dunk low nike off-white": [
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0
   ],
   "nike syna tech": [
    90.0,
@@ -42253,16 +41078,6 @@
    310.0,
    310.0,
    310.0
-  ],
-  "stone island softshell jacke": [
-   299.0,
-   369.0,
-   299.0,
-   369.0,
-   299.0,
-   369.0,
-   299.0,
-   369.0
   ],
   "stone island light soft": [
    185.0,
@@ -43157,32 +41972,6 @@
    10.0,
    10.0
   ],
-  "cal nike tam crian": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
   "nike palace total iii": [
    250.0,
    250.0,
@@ -43808,16 +42597,6 @@
    204.0,
    204.0
   ],
-  "stone island shado project": [
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0
-  ],
   "stone island supreme corduroy": [
    1500.0,
    1500.0,
@@ -43981,16 +42760,6 @@
    2.0,
    2.0
   ],
-  "polo ralph lauren tracksuit": [
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
   "polo ralph lauren jeans": [
    8.4,
    8.4,
@@ -44054,61 +42823,6 @@
    399.0,
    399.0
   ],
-  "polo ralph lauren harrington": [
-   139.7,
-   42.0,
-   80.0,
-   80.0,
-   80.0,
-   87.0,
-   139.7,
-   42.0,
-   80.0,
-   80.0,
-   80.0,
-   87.0,
-   139.7,
-   80.0,
-   80.0,
-   80.0,
-   87.0,
-   139.7,
-   80.0,
-   80.0,
-   80.0,
-   87.0
-  ],
-  "polo ralph lauren jacke": [
-   284.5,
-   142.3,
-   100.0,
-   90.0,
-   100.0,
-   90.0,
-   88.0,
-   75.0,
-   250.0,
-   100.0,
-   90.0,
-   100.0,
-   90.0,
-   88.0,
-   75.0,
-   250.0,
-   100.0,
-   90.0,
-   100.0,
-   90.0,
-   88.0,
-   75.0,
-   250.0,
-   100.0,
-   100.0,
-   90.0,
-   88.0,
-   75.0,
-   250.0
-  ],
   "hanorac fear god essentials": [
    89.8,
    89.8,
@@ -44132,21 +42846,6 @@
    80.0,
    80.0,
    80.0
-  ],
-  "fear god essentials ss22": [
-   73.3,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0
   ],
   "jogo psp essentials hannah": [
    4.0,
@@ -45208,35 +43907,11 @@
    220.0,
    220.0
   ],
-  "sweatshirt stone island": [
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0
-  ],
   "camisa mulher ralph lauren": [
    90.0,
    90.0,
    90.0,
    90.0
-  ],
-  "casaco ralph lauren anos": [
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0
   ],
   "casaco ralph lauren branco": [
    90.0,
@@ -45253,16 +43928,6 @@
    8.0,
    8.0,
    8.0
-  ],
-  "vendo blus homem marca": [
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0
   ],
   "t-shirt crian ralph lauren": [
    10.0,
@@ -45314,32 +43979,6 @@
    165.0,
    165.0,
    165.0
-  ],
-  "blus ralph lauren": [
-   125.0,
-   99.0,
-   99.0,
-   125.0,
-   99.0,
-   145.0,
-   125.0,
-   99.0,
-   99.0,
-   125.0,
-   99.0,
-   145.0,
-   125.0,
-   99.0,
-   99.0,
-   125.0,
-   99.0,
-   145.0,
-   125.0,
-   99.0,
-   99.0,
-   125.0,
-   99.0,
-   145.0
   ],
   "casaco ralph lauren novo-": [
    100.0,
@@ -45413,70 +44052,6 @@
    10.0,
    10.0
   ],
-  "vestido como novo ralph": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "puffer ralph lauren": [
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0
-  ],
   "casaco ralph lauren": [
    270.0,
    110.0,
@@ -45509,32 +44084,6 @@
    80.0,
    270.0
   ],
-  "vendo casaco ralph lauren": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
   "vestido polo ralph lauren": [
    6.0,
    6.0,
@@ -45550,16 +44099,6 @@
    185.0,
    185.0,
    185.0
-  ],
-  "vestido utico ralph lauren": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "vestido rosa fuschia ralph": [
    55.0
@@ -45586,16 +44125,6 @@
    100.0,
    100.0,
    100.0
-  ],
-  "polo lacoste muito bom": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "facto treino lacoste": [
    130.0,
@@ -46035,20 +44564,6 @@
    220.0,
    220.0
   ],
-  "riflov bunda ralph lauren": [
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0
-  ],
   "zimn bunda ralph lauren": [
    250.0,
    250.0,
@@ -46326,20 +44841,6 @@
    120.0,
    120.0,
    120.0
-  ],
-  "giacca polo ralph lauren": [
-   90.0,
-   95.0,
-   88.0,
-   90.0,
-   95.0,
-   88.0,
-   90.0,
-   95.0,
-   88.0,
-   90.0,
-   95.0,
-   88.0
   ],
   "giacca imbottita nera polo": [
    110.0,
@@ -46873,16 +45374,6 @@
    6.8,
    6.8
   ],
-  "skijacke columbia titanium": [
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0
-  ],
   "kurze leichte hose von": [
    10.0,
    10.0,
@@ -47104,16 +45595,6 @@
    14.0,
    14.0
   ],
-  "nike sportswear down windrunner": [
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
   "trening nike tech fleece": [
    70.0,
    120.0,
@@ -47130,36 +45611,6 @@
    120.0,
    79.8,
    79.8
-  ],
-  "vesta nike sportswear storm-fit": [
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0
   ],
   "jacheta pentru sport nike": [
    130.0,
@@ -47221,10 +45672,6 @@
    80.0,
    80.0,
    80.0
-  ],
-  "nike-sportswear down-fill windrunner jacket": [
-   89.0,
-   89.0
   ],
   "nike windrunner down mens": [
    125.0,
@@ -47295,19 +45742,6 @@
    5.0,
    5.0,
    5.0
-  ],
-  "shirt nike dri fit": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "t-shirt nike fit": [
    10.0,
@@ -47433,15 +45867,6 @@
    28.4,
    28.4
   ],
-  "stone island vintage knitwear": [
-   100.8,
-   100.8,
-   100.8,
-   100.8,
-   100.8,
-   100.8,
-   100.8
-  ],
   "stone island vintage dual": [
    186.6,
    186.6,
@@ -47550,16 +45975,6 @@
    144.5,
    144.5
   ],
-  "stone island jacke xxl": [
-   525.0,
-   525.0,
-   525.0,
-   525.0,
-   525.0,
-   525.0,
-   525.0,
-   525.0
-  ],
   "stone island david mantel": [
    359.0,
    359.0,
@@ -47583,28 +45998,6 @@
    420.0,
    420.0,
    420.0
-  ],
-  "stone island jacke": [
-   275.0,
-   370.0,
-   399.0,
-   760.0,
-   1200.0,
-   275.0,
-   370.0,
-   399.0,
-   760.0,
-   1200.0,
-   275.0,
-   370.0,
-   399.0,
-   760.0,
-   1200.0,
-   275.0,
-   370.0,
-   399.0,
-   760.0,
-   1200.0
   ],
   "giacca stone island vintage": [
    222.0,
@@ -48041,25 +46434,6 @@
    100.0,
    100.0
   ],
-  "polo ralph lauren double": [
-   90.0,
-   90.0,
-   51.1,
-   75.0,
-   90.0,
-   90.0,
-   195.0,
-   51.1,
-   75.0,
-   88.2,
-   90.0,
-   90.0,
-   195.0,
-   51.1,
-   90.0,
-   90.0,
-   195.0
-  ],
   "polo ralph lauren striped": [
    160.0,
    160.0,
@@ -48133,38 +46507,6 @@
    5.0,
    5.0,
    5.0
-  ],
-  "casaco polo ralph lauren": [
-   85.0,
-   80.0,
-   120.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   80.0,
-   80.0,
-   120.0,
-   85.0,
-   80.0,
-   85.0,
-   85.0,
-   120.0,
-   85.0,
-   80.0,
-   120.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   80.0,
-   80.0,
-   120.0,
-   85.0,
-   80.0,
-   85.0,
-   85.0,
-   120.0
   ],
   "casaco acolchoado polo ralph": [
    75.0,
@@ -48739,21 +47081,6 @@
    310.0,
    310.0
   ],
-  "fear god essentials nba": [
-   93.0,
-   120.0,
-   120.0,
-   100.0,
-   120.0,
-   120.0,
-   100.0,
-   120.0,
-   120.0,
-   100.0,
-   120.0,
-   120.0,
-   100.0
-  ],
   "adidas trefoil essentials hoodie": [
    10.0,
    10.0,
@@ -48772,12 +47099,6 @@
    100.0,
    100.0
   ],
-  "fear god essentials fleece": [
-   94.5,
-   94.5,
-   94.5,
-   94.5
-  ],
   "essentials zip-hoodie black": [
    46.2,
    46.2,
@@ -48787,17 +47108,6 @@
    46.2,
    46.2,
    46.2
-  ],
-  "hoodie fear god essentials": [
-   40.0,
-   31.5,
-   31.5,
-   31.5,
-   31.5,
-   31.5,
-   31.5,
-   31.5,
-   31.5
   ],
   "jordan essentials fleece pullover": [
    23.1,
@@ -48851,20 +47161,6 @@
    85.0,
    94.5
   ],
-  "fear god essentials s22": [
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4
-  ],
   "essentials zip hoodie": [
    100.0,
    100.0,
@@ -48902,38 +47198,6 @@
    13.6,
    80.0,
    80.0
-  ],
-  "essentials fear god hoodie": [
-   76.7,
-   70.5,
-   100.0,
-   55.3,
-   70.5,
-   121.0,
-   80.9,
-   64.5,
-   55.3,
-   76.7,
-   70.5,
-   100.0,
-   121.0,
-   80.9,
-   70.5,
-   76.7,
-   70.5,
-   100.0,
-   70.5,
-   76.7,
-   70.5,
-   100.0,
-   70.5,
-   76.7,
-   70.5,
-   100.0,
-   70.5,
-   76.7,
-   70.5,
-   100.0
   ],
   "completo jordan essentials washed": [
    170.0,
@@ -49442,32 +47706,6 @@
    80.0,
    80.0
   ],
-  "casaco lacoste azul": [
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0
-  ],
   "sapatilhas originais lacoste": [
    37.0,
    37.0,
@@ -49595,38 +47833,6 @@
    9.0,
    9.0,
    9.0
-  ],
-  "casaco lacoste": [
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   90.0
   ],
   "casaco ski montanha chuva": [
    55.0,
@@ -50147,24 +48353,6 @@
    81.3,
    81.3
   ],
-  "gyakusou nike undercover japan": [
-   94.5,
-   79.8,
-   79.8,
-   94.5,
-   94.5,
-   79.8,
-   79.8,
-   94.5,
-   94.5,
-   79.8,
-   79.8,
-   94.5,
-   94.5,
-   79.8,
-   79.8,
-   94.5
-  ],
   "nike acg cosmic peaks": [
    87.2,
    87.2,
@@ -50517,38 +48705,6 @@
    80.0,
    80.0
   ],
-  "nike sportswear storm-fit windrunner": [
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   168.0,
-   159.0,
-   127.3,
-   179.0,
-   169.0,
-   100.0,
-   157.5,
-   157.5,
-   162.8,
-   179.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   159.0,
-   127.3,
-   179.0,
-   169.0,
-   100.0,
-   142.8,
-   162.8,
-   157.5,
-   157.5,
-   179.0,
-   110.0
-  ],
   "nike alliance daunenjacke rare": [
    119.0,
    119.0,
@@ -50819,22 +48975,6 @@
    92.0,
    92.0,
    92.0
-  ],
-  "manchester united nike football": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
   ],
   "vestido nike desporto": [
    7.5,
@@ -51475,38 +49615,6 @@
    126.0,
    126.0
   ],
-  "fear god essentials fog": [
-   94.5,
-   125.8,
-   125.8,
-   125.8,
-   141.2,
-   83.8,
-   94.5,
-   130.1,
-   130.1,
-   125.8,
-   94.5,
-   94.5,
-   125.8,
-   125.8,
-   104.8,
-   157.5,
-   94.5,
-   130.1,
-   123.9,
-   157.5,
-   130.1,
-   125.8,
-   125.8,
-   102.9,
-   136.5,
-   125.8,
-   125.8,
-   102.9,
-   136.5,
-   136.5
-  ],
   "true religion gallery dept": [
    80.0,
    80.0,
@@ -51578,16 +49686,6 @@
    79.8,
    79.8,
    79.8
-  ],
-  "supreme lacoste windjacke peach": [
-   239.0,
-   239.0,
-   239.0,
-   239.0,
-   239.0,
-   239.0,
-   239.0,
-   239.0
   ],
   "supreme lacoste logo panel": [
    90.0,
@@ -51814,16 +49912,6 @@
    90.0,
    90.0
   ],
-  "ghete adidas fear god": [
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
   "adidas wales bonner army": [
    130.0,
    130.0,
@@ -51841,26 +49929,6 @@
    109.8,
    109.8,
    109.8
-  ],
-  "adidas fear god carbon": [
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
-  "adidas fear god atletics": [
-   87.0,
-   87.0,
-   87.0,
-   87.0,
-   87.0,
-   87.0,
-   87.0,
-   87.0
   ],
   "samba adidas originais": [
    75.0,
@@ -51883,22 +49951,6 @@
    7.5,
    7.5,
    7.5
-  ],
-  "cal fato treino adidas": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   18.0,
-   10.0,
-   18.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "sand lias adidas": [
    3.5,
@@ -51986,36 +50038,6 @@
    10.0,
    10.0
   ],
-  "adidas adidas fear god": [
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0
-  ],
-  "adidas athletics suede fear": [
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0
-  ],
-  "adidas athletics los angeles": [
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0
-  ],
   "adidas superstar wales bonner": [
    136.5,
    136.5,
@@ -52081,92 +50103,6 @@
    75.0,
    75.0,
    75.0
-  ],
-  "adidas fear god kos": [
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0
-  ],
-  "adidas fear god los": [
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0
-  ],
-  "adidas fear god grigio": [
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0
-  ],
-  "adidas fear god athletics": [
-   99.0,
-   97.0,
-   105.0,
-   205.0,
-   184.5,
-   100.0,
-   105.0,
-   205.0,
-   184.5,
-   100.0,
-   99.0,
-   97.0,
-   99.0,
-   97.0,
-   105.0,
-   205.0,
-   184.5,
-   100.0,
-   105.0,
-   205.0,
-   184.5,
-   100.0,
-   99.0,
-   97.0,
-   99.0,
-   97.0,
-   105.0,
-   205.0,
-   184.5,
-   100.0
   ],
   "pantaloni training adidas original": [
    10.0,
@@ -52413,16 +50349,6 @@
    90.0,
    90.0
   ],
-  "porta lapis moda puffer": [
-   6.0,
-   6.0,
-   6.0,
-   6.0,
-   6.0,
-   6.0,
-   6.0,
-   6.0
-  ],
   "sapatilhas nike revolution": [
    10.0,
    10.0,
@@ -52437,16 +50363,6 @@
    90.0,
    90.0,
    90.0
-  ],
-  "marca nike modelo court": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "sapatilhas nike tamanho": [
    7.0,
@@ -52716,27 +50632,6 @@
    75.2,
    75.2,
    75.2
-  ],
-  "nike black hooded tracksuit": [
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0
   ],
   "nike black tracksuit set": [
    100.0,
@@ -53265,17 +51160,6 @@
    80.0,
    80.0
   ],
-  "jacken stone island": [
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0
-  ],
   "nike acg stare buna": [
    300.0,
    300.0,
@@ -53441,25 +51325,6 @@
    0.0,
    0.0,
    0.0
-  ],
-  "t-shirt nike athletic dept": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "apple watch nike": [
    140.0,
@@ -53725,23 +51590,6 @@
    275.0,
    275.0,
    275.0
-  ],
-  "nike blazer low off-white": [
-   160.0,
-   149.9,
-   120.4,
-   140.0,
-   140.0,
-   160.0,
-   140.0,
-   140.0,
-   160.0,
-   140.0,
-   140.0,
-   160.0,
-   140.0,
-   140.0,
-   160.0
   ],
   "off white nike nrg": [
    85.0,
@@ -54455,28 +52303,6 @@
    419.9,
    419.9
   ],
-  "vintage stone island tela": [
-   3756.7,
-   900.0,
-   900.0,
-   3594.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0
-  ],
   "stone island tela stella": [
    1957.8,
    1084.1,
@@ -54978,38 +52804,6 @@
    100.0,
    100.0
   ],
-  "saia adolescente ralph lauren": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
   "sweat ralph lauren": [
    80.0,
    45.0,
@@ -55190,38 +52984,6 @@
    73.1,
    73.1
   ],
-  "fog fear god essentials": [
-   147.0,
-   126.0,
-   73.5,
-   150.0,
-   150.0,
-   73.5,
-   157.5,
-   147.0,
-   150.0,
-   147.0,
-   126.0,
-   73.5,
-   150.0,
-   150.0,
-   73.5,
-   157.5,
-   147.0,
-   150.0,
-   147.0,
-   126.0,
-   73.5,
-   150.0,
-   150.0,
-   73.5,
-   157.5,
-   147.0,
-   150.0,
-   147.0,
-   126.0,
-   73.5
-  ],
   "adidas essentials 3-stripes crewneck": [
    16.8,
    16.8,
@@ -55279,25 +53041,6 @@
   ],
   "vestido lacoste azul": [
    20.0
-  ],
-  "log tipo publicidade oficial": [
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0
   ],
   "sapatilhas lacoste": [
    80.0,
@@ -55665,38 +53408,6 @@
    52.5,
    84.0,
    52.5
-  ],
-  "alo yoga": [
-   500.0,
-   100.0,
-   8.0,
-   104.0,
-   159.6,
-   105.0,
-   172.2,
-   199.5,
-   220.5,
-   172.2,
-   500.0,
-   100.0,
-   8.0,
-   104.0,
-   159.6,
-   105.0,
-   172.2,
-   199.5,
-   220.5,
-   172.2,
-   500.0,
-   100.0,
-   8.0,
-   104.0,
-   159.6,
-   105.0,
-   172.2,
-   199.5,
-   220.5,
-   172.2
   ],
   "alo yoga suit trouser": [
    143.0,
@@ -56425,11 +54136,6 @@
   "casaco treino nike": [
    15.0
   ],
-  "casaco nike original 5-6": [
-   10.0,
-   10.0,
-   10.0
-  ],
   "nike bola futebol edi": [
    520.0,
    520.0,
@@ -56541,17 +54247,6 @@
    10.0,
    10.0,
    10.0
-  ],
-  "nike dunk low purple": [
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0
   ],
   "nike dunk court purple": [
    110.0,
@@ -57585,33 +55280,11 @@
    90.0,
    90.0
   ],
-  "nike dunk low light": [
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0
-  ],
   "nike nocta tamanho": [
    180.0,
    180.0,
    180.0,
    180.0
-  ],
-  "red nike t-shirt": [
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0
   ],
   "sapatilhas -nike hot step": [
    75.0,
@@ -57848,38 +55521,6 @@
    81.3,
    81.3
   ],
-  "nike sportswear tech fleece": [
-   150.1,
-   80.0,
-   80.0,
-   84.0,
-   80.0,
-   80.0,
-   84.0,
-   84.0,
-   75.0,
-   72.5,
-   75.0,
-   72.5,
-   75.0,
-   85.0,
-   80.0,
-   80.0,
-   72.5,
-   84.0,
-   84.0,
-   80.0,
-   80.0,
-   84.0,
-   80.0,
-   80.0,
-   84.0,
-   84.0,
-   75.0,
-   72.5,
-   75.0,
-   72.5
-  ],
   "nike tech fleas": [
    10.5,
    10.5
@@ -58023,38 +55664,6 @@
    5.1,
    5.1
   ],
-  "nike tech nocta": [
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   11.9,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   11.9,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   11.9,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   11.9
-  ],
   "nike nocta": [
    27.2,
    47.2,
@@ -58086,38 +55695,6 @@
    8.5,
    10.2,
    0.0
-  ],
-  "nike tech fleece": [
-   10.5,
-   8.5,
-   8.5,
-   8.5,
-   127.5,
-   5.1,
-   8.8,
-   8.8,
-   5.9,
-   90.0,
-   199.0,
-   173.3,
-   10.2,
-   90.0,
-   10.0,
-   115.0,
-   100.0,
-   90.0,
-   125.0,
-   14.7,
-   42.0,
-   10.5,
-   8.5,
-   8.5,
-   8.5,
-   127.5,
-   5.1,
-   8.8,
-   8.8,
-   5.9
   ],
   "nike ballschuh": [
    299.0,
@@ -58332,19 +55909,6 @@
    73.2,
    93.7,
    73.2
-  ],
-  "tepl nike tech fleece": [
-   73.8,
-   73.8,
-   73.8,
-   73.8,
-   73.8,
-   73.8,
-   73.8,
-   73.8,
-   73.8,
-   73.8,
-   73.8
   ],
   "nike nocta tepl": [
    75.0,
@@ -58731,24 +56295,6 @@
    17.9,
    17.9
   ],
-  "nike sportswear club fleece": [
-   80.0,
-   11.7,
-   10.5,
-   11.7,
-   10.5,
-   80.0,
-   11.7,
-   10.5,
-   10.5,
-   11.7,
-   80.0,
-   11.7,
-   11.7,
-   80.0,
-   10.5,
-   11.7
-  ],
   "nike club woven pants": [
    24.2,
    24.2,
@@ -58776,15 +56322,6 @@
    11.6,
    11.6
   ],
-  "maglietta t-shirt nike verde": [
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0
-  ],
   "pantaloni tuta nike neri": [
    7.0,
    7.0,
@@ -58802,38 +56339,6 @@
    241.5,
    241.5,
    241.5
-  ],
-  "stone island shadow project": [
-   340.0,
-   380.0,
-   450.0,
-   260.0,
-   380.0,
-   500.0,
-   1049.8,
-   630.0,
-   360.0,
-   450.0,
-   360.0,
-   340.0,
-   380.0,
-   450.0,
-   260.0,
-   380.0,
-   500.0,
-   1049.8,
-   630.0,
-   360.0,
-   450.0,
-   360.0,
-   340.0,
-   380.0,
-   450.0,
-   260.0,
-   380.0,
-   500.0,
-   1049.8,
-   630.0
   ],
   "stone island sweater shadow": [
    189.0,
@@ -58890,17 +56395,6 @@
    110.0,
    110.0
   ],
-  "stone island saia doppia": [
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0
-  ],
   "stone island supreme reflective": [
    500.0,
    500.0,
@@ -58938,38 +56432,6 @@
    150.0,
    350.0,
    650.0
-  ],
-  "stone island new balance": [
-   430.5,
-   346.5,
-   419.8,
-   346.5,
-   301.2,
-   500.0,
-   450.0,
-   430.5,
-   346.5,
-   275.0,
-   585.0,
-   280.0,
-   280.0,
-   290.0,
-   420.0,
-   235.2,
-   295.0,
-   430.5,
-   346.5,
-   419.8,
-   346.5,
-   301.2,
-   500.0,
-   450.0,
-   275.0,
-   585.0,
-   280.0,
-   280.0,
-   290.0,
-   420.0
   ],
   "capospalla stone island shadow": [
    800.0,
@@ -59023,38 +56485,6 @@
    140.0,
    140.0
   ],
-  "stone island": [
-   10.2,
-   255.0,
-   350.0,
-   189.0,
-   150.0,
-   399.0,
-   1400.0,
-   250.0,
-   357.0,
-   273.0,
-   1365.0,
-   300.0,
-   300.0,
-   299.0,
-   2600.0,
-   341.9,
-   619.5,
-   72.2,
-   108.2,
-   63.0,
-   117.4,
-   294.0,
-   262.5,
-   10.2,
-   255.0,
-   350.0,
-   189.0,
-   150.0,
-   399.0,
-   1400.0
-  ],
   "sweat stone island preta": [
    25.0
   ],
@@ -59069,38 +56499,6 @@
    130.0,
    130.0,
    130.0
-  ],
-  "sweat stone island": [
-   100.0,
-   100.0,
-   80.0,
-   100.0,
-   80.0,
-   100.0,
-   80.0,
-   100.0,
-   100.0,
-   100.0,
-   80.0,
-   100.0,
-   100.0,
-   100.0,
-   80.0,
-   100.0,
-   80.0,
-   100.0,
-   80.0,
-   100.0,
-   100.0,
-   100.0,
-   80.0,
-   100.0,
-   100.0,
-   100.0,
-   80.0,
-   100.0,
-   80.0,
-   100.0
   ],
   "sweat hoddie stone island": [
    150.0,
@@ -59146,38 +56544,6 @@
    91.8,
    91.8,
    91.8
-  ],
-  "stone island ghost piece": [
-   220.5,
-   294.0,
-   340.6,
-   343.4,
-   609.0,
-   294.0,
-   304.5,
-   463.1,
-   463.1,
-   630.0,
-   463.1,
-   463.1,
-   700.0,
-   340.2,
-   275.1,
-   220.5,
-   294.0,
-   340.6,
-   343.4,
-   609.0,
-   294.0,
-   304.5,
-   463.1,
-   463.1,
-   630.0,
-   463.1,
-   463.1,
-   700.0,
-   463.1,
-   463.1
   ],
   "stone island ripstop": [
    85.1,
@@ -59285,38 +56651,6 @@
    300.0,
    300.0,
    300.0
-  ],
-  "giacca stone island": [
-   180.0,
-   220.0,
-   490.0,
-   320.0,
-   399.0,
-   799.0,
-   320.0,
-   180.0,
-   220.0,
-   180.0,
-   220.0,
-   490.0,
-   320.0,
-   399.0,
-   799.0,
-   320.0,
-   180.0,
-   220.0,
-   180.0,
-   220.0,
-   490.0,
-   320.0,
-   399.0,
-   799.0,
-   320.0,
-   180.0,
-   220.0,
-   180.0,
-   220.0,
-   490.0
   ],
   "giacca overshirt stone island": [
    150.0,
@@ -59578,56 +56912,6 @@
    10.0,
    10.0
   ],
-  "camisola ralph lauren": [
-   10.0,
-   6.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   6.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   6.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   6.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   6.0,
-   10.0,
-   10.0
-  ],
-  "pijama ralph lauren": [
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0
-  ],
-  "vestido ralph lauren 12m": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
   "ralph lauren": [
    6.0,
    13.4,
@@ -59780,38 +57064,6 @@
    26.2,
    37.6,
    37.8
-  ],
-  "polo ralph lauren": [
-   25.2,
-   77.7,
-   15.8,
-   21.0,
-   8.5,
-   51.0,
-   8.5,
-   79.9,
-   13.6,
-   10.2,
-   8.5,
-   85.0,
-   4.2,
-   10.2,
-   8.5,
-   8.5,
-   11.9,
-   145.0,
-   145.0,
-   12.0,
-   5.4,
-   115.5,
-   86.1,
-   7.4,
-   15.8,
-   79.0,
-   27.3,
-   27.3,
-   111.1,
-   14.7
   ],
   "polo ralph lauren zip": [
    32.6,
@@ -59990,29 +57242,6 @@
    130.0,
    130.0,
    130.0
-  ],
-  "vendo bolsa lacoste": [
-   135.0,
-   75.0,
-   75.0,
-   75.0,
-   135.0,
-   135.0,
-   75.0,
-   75.0,
-   75.0,
-   135.0,
-   135.0,
-   75.0,
-   75.0,
-   75.0,
-   135.0,
-   135.0,
-   75.0,
-   75.0,
-   75.0,
-   135.0,
-   135.0
   ],
   "fita lacoste nova": [
    5.0,
@@ -60243,64 +57472,6 @@
    103.8,
    103.8
   ],
-  "aloyoga airbrush high-waist heart": [
-   96.6,
-   94.5,
-   96.6,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   94.5
-  ],
-  "alo yoga high-waist airlift": [
-   59.3,
-   96.0,
-   73.5,
-   98.7,
-   98.7,
-   73.5,
-   98.7,
-   73.5,
-   98.7,
-   98.7,
-   73.5,
-   98.7,
-   73.5,
-   98.7,
-   98.7,
-   73.5,
-   98.7,
-   73.5,
-   98.7,
-   98.7,
-   73.5,
-   98.7,
-   73.5,
-   98.7
-  ],
   "alo yoga stretch high": [
    20.0,
    20.0,
@@ -60352,17 +57523,6 @@
    129.0,
    129.0
   ],
-  "adidas adios pro": [
-   95.0,
-   115.0,
-   95.0,
-   115.0,
-   95.0,
-   115.0,
-   95.0,
-   115.0,
-   95.0
-  ],
   "adidas evo atr": [
    120.0,
    120.0,
@@ -60383,15 +57543,6 @@
    72.0,
    72.0,
    72.0
-  ],
-  "adidas adistar byd lightstrike": [
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0
   ],
   "adidas adizero boston sapatilhas": [
    110.0,
@@ -60449,21 +57600,6 @@
    120.0,
    120.0
   ],
-  "sapatilhas corrida adidas adizero": [
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0
-  ],
   "sapatilhas adidas adizero prime": [
    120.0,
    120.0,
@@ -60498,21 +57634,6 @@
    80.0,
    5.0,
    80.0
-  ],
-  "sapatilhas adidas crian bom": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "adidas adizeroaruku jq2405 us9": [
    69.3,
@@ -60737,38 +57858,6 @@
    10.2,
    10.2
   ],
-  "adidas": [
-   8.5,
-   5.9,
-   8.5,
-   4.7,
-   7.4,
-   120.0,
-   117.6,
-   204.0,
-   52.5,
-   42.0,
-   92.0,
-   52.5,
-   85.0,
-   85.0,
-   8.5,
-   5.9,
-   8.5,
-   90.0,
-   7.4,
-   4.7,
-   7.4,
-   120.0,
-   117.6,
-   204.0,
-   52.5,
-   42.0,
-   92.0,
-   52.5,
-   85.0,
-   85.0
-  ],
   "adidas f50 adizero": [
    5.8,
    10.5,
@@ -60989,38 +58078,6 @@
    92.0,
    92.0,
    92.0
-  ],
-  "adidas adizero evo": [
-   110.0,
-   95.0,
-   109.2,
-   93.5,
-   76.5,
-   80.0,
-   85.0,
-   85.0,
-   90.0,
-   90.0,
-   90.0,
-   85.0,
-   85.0,
-   75.0,
-   75.0,
-   80.0,
-   90.0,
-   85.0,
-   90.0,
-   80.0,
-   110.0,
-   95.0,
-   109.2,
-   93.5,
-   76.5,
-   80.0,
-   85.0,
-   85.0,
-   90.0,
-   90.0
   ],
   "adidas adizero prime": [
    46.2,
@@ -61389,48 +58446,6 @@
    100.0,
    100.0
   ],
-  "nike tech fleece kalhoty": [
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4
-  ],
-  "nike tech fleece komplety": [
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4
-  ],
   "bunda nike vel xxl": [
    102.5,
    102.5,
@@ -61540,119 +58555,3262 @@
    110.0,
    110.0,
    110.0
+  ],
+  "nike zoomx vaporfly next": [
+   109.2,
+   109.2,
+   109.2,
+   109.2
+  ],
+  "gyakusou nike undercover japan": [
+   94.5,
+   79.8,
+   79.8,
+   94.5,
+   94.5,
+   79.8,
+   79.8,
+   94.5,
+   94.5,
+   79.8,
+   79.8,
+   94.5,
+   94.5,
+   79.8,
+   79.8,
+   94.5,
+   94.5,
+   79.8
+  ],
+  "nikelab nsw gyakusou gaiter": [
+   73.5,
+   73.5,
+   73.5,
+   73.5
+  ],
+  "nike zoom pegasus gyakusou": [
+   90.0,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "porta lapis moda puffer": [
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0
+  ],
+  "pantaloncini gym nike pro": [
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0
+  ],
+  "camisolas rmicas cnicas columbia": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "columbia omni-wick": [
+   6.3,
+   10.5,
+   7.4,
+   6.3,
+   10.5,
+   7.4,
+   6.3,
+   10.5,
+   7.4,
+   6.3,
+   10.5,
+   7.4,
+   6.3,
+   10.5,
+   7.4
+  ],
+  "columbia pfg": [
+   10.3,
+   10.0,
+   10.3,
+   10.0,
+   10.3,
+   10.0,
+   10.3,
+   10.0,
+   10.3
+  ],
+  "red nike t-shirt": [
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0
+  ],
+  "nike black cotton hybrid": [
+   110.0,
+   110.0,
+   110.0,
+   110.0
+  ],
+  "nike mind black chrome": [
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0
+  ],
+  "sapatilha bota nike dunk": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "original nike air trainer": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "cal nike tam crian": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "nike p-6000 metallic silver": [
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0
+  ],
+  "nike tech nocta": [
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   11.9,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   11.9,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   11.9,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   11.9,
+   110.0
+  ],
+  "nike blazer low off-white": [
+   160.0,
+   149.9,
+   120.4,
+   140.0,
+   140.0,
+   160.0,
+   140.0,
+   140.0,
+   160.0,
+   140.0,
+   140.0,
+   160.0,
+   140.0,
+   140.0,
+   160.0,
+   140.0
+  ],
+  "t-shirt nike athletic dept": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "dunk low nike off-white": [
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0
+  ],
+  "nike dunk low light": [
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0
+  ],
+  "marca nike modelo court": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "nike air max joga": [
+   169.0,
+   169.0,
+   169.0,
+   169.0,
+   169.0
+  ],
+  "nike dunk low pro": [
+   55.7,
+   200.0,
+   160.0,
+   200.0,
+   160.0,
+   200.0,
+   160.0,
+   200.0,
+   160.0,
+   200.0,
+   160.0
+  ],
+  "nike dunk low purple": [
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0
+  ],
+  "nike silver tag": [
+   11.6,
+   11.6,
+   11.6,
+   11.6,
+   11.6
+  ],
+  "nike vintage 90s silver": [
+   6.9,
+   6.9,
+   6.9,
+   6.9,
+   6.9
+  ],
+  "balltrikot fantrikot heimtrikot vereinstrikot": [
+   140.0,
+   140.0,
+   140.0,
+   140.0
+  ],
+  "nike dunk low ebay": [
+   200.0,
+   200.0,
+   200.0,
+   200.0
+  ],
+  "vesta nike sportswear storm-fit": [
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0
+  ],
+  "nike sportswear down windrunner": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "tricouri nike dri-fit 128-137": [
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0
+  ],
+  "nike dri fit tank": [
+   11.0,
+   11.0,
+   11.0,
+   11.0,
+   11.0
+  ],
+  "top sport nike": [
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0
+  ],
+  "nike-sportswear down-fill windrunner jacket": [
+   89.0,
+   89.0,
+   89.0
+  ],
+  "t-shirt nike dark blue": [
+   7.0,
+   7.0,
+   7.0,
+   7.0
+  ],
+  "t-shirt nike sportswear preta": [
+   8.0,
+   8.0,
+   8.0,
+   8.0
+  ],
+  "manchester united nike football": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "shirt nike dri fit": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "t-shirt nike dri-fit para": [
+   7.0,
+   7.0,
+   7.0,
+   7.0,
+   7.0
+  ],
+  "t-shirt nike dri-fit tamanho": [
+   7.0,
+   7.0,
+   7.0,
+   7.0,
+   7.0
+  ],
+  "nike sportswear essential crop": [
+   9.0
+  ],
+  "nike sportswear air max": [
+   9.5,
+   9.5
+  ],
+  "nike sportswear tech fleece": [
+   80.0,
+   84.0,
+   84.0,
+   75.0,
+   72.5,
+   75.0,
+   72.5,
+   75.0,
+   85.0,
+   80.0,
+   80.0,
+   72.5,
+   84.0,
+   84.0,
+   80.0,
+   80.0,
+   84.0,
+   80.0,
+   80.0,
+   84.0,
+   84.0,
+   75.0,
+   72.5,
+   75.0,
+   72.5,
+   75.0,
+   85.0,
+   80.0,
+   80.0,
+   72.5
+  ],
+  "nike sportswear storm-fit windrunner": [
+   110.0,
+   110.0,
+   110.0,
+   168.0,
+   159.0,
+   127.3,
+   179.0,
+   169.0,
+   100.0,
+   157.5,
+   157.5,
+   162.8,
+   179.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   159.0,
+   127.3,
+   179.0,
+   169.0,
+   100.0,
+   142.8,
+   162.8,
+   157.5,
+   157.5,
+   179.0,
+   110.0,
+   168.0
+  ],
+  "nike sportswear modern hoodie": [
+   14.7,
+   14.7
+  ],
+  "nike sportswear black faux": [
+   70.4,
+   70.4,
+   70.4,
+   70.4,
+   70.4,
+   70.4,
+   70.4,
+   70.4
+  ],
+  "nike zip nsw fleece": [
+   12.6,
+   12.6,
+   12.6
+  ],
+  "nike sportswear rally jogger": [
+   44.1,
+   44.1,
+   44.1,
+   44.1
+  ],
+  "nike sportswear modern pullover": [
+   44.1,
+   44.1,
+   44.1,
+   44.1
+  ],
+  "nike sportswear club fleece": [
+   80.0,
+   11.7,
+   10.5,
+   11.7,
+   10.5,
+   80.0,
+   11.7,
+   10.5,
+   10.5,
+   11.7,
+   80.0,
+   11.7,
+   11.7,
+   80.0,
+   10.5,
+   11.7,
+   10.5,
+   11.7
+  ],
+  "nike tech fleece kalhoty": [
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4
+  ],
+  "nike tech fleece komplety": [
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4
+  ],
+  "tepl nike tech fleece": [
+   73.8,
+   73.8,
+   73.8,
+   73.8,
+   73.8,
+   73.8,
+   73.8,
+   73.8,
+   73.8,
+   73.8,
+   73.8,
+   73.8
+  ],
+  "msk sportovn top nike": [
+   14.3,
+   14.3,
+   14.3,
+   14.3,
+   14.3
+  ],
+  "t-shirt nike uomo": [
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "maglietta t-shirt nike verde": [
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "pantaloncino nike": [
+   10.0,
+   10.0
+  ],
+  "pantaloni sportivi nike dri": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "pantaloni running nike dri-fit": [
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0
+  ],
+  "pantaloni nike dri-fit neri": [
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0
+  ],
+  "stone island cotton stretch": [
+   92.4,
+   92.4,
+   92.4,
+   92.4,
+   92.4,
+   92.4,
+   92.4,
+   92.4,
+   92.4,
+   92.4,
+   92.4,
+   92.4
+  ],
+  "stone island ghost": [
+   78.4,
+   93.7,
+   78.4,
+   93.7,
+   78.4,
+   93.7,
+   78.4,
+   93.7
+  ],
+  "stone island ghost piece": [
+   700.0,
+   340.2,
+   275.1,
+   220.5,
+   294.0,
+   340.6,
+   343.4,
+   609.0,
+   294.0,
+   304.5,
+   463.1,
+   463.1,
+   630.0,
+   463.1,
+   463.1,
+   700.0,
+   463.1,
+   463.1,
+   340.2,
+   275.1,
+   220.5,
+   294.0,
+   340.6,
+   343.4,
+   609.0,
+   294.0,
+   304.5,
+   463.1,
+   463.1,
+   630.0
+  ],
+  "stone island new balance": [
+   419.8,
+   346.5,
+   301.2,
+   500.0,
+   450.0,
+   430.5,
+   346.5,
+   275.0,
+   585.0,
+   280.0,
+   280.0,
+   290.0,
+   420.0,
+   235.2,
+   295.0,
+   430.5,
+   346.5,
+   419.8,
+   346.5,
+   301.2,
+   500.0,
+   450.0,
+   275.0,
+   585.0,
+   280.0,
+   280.0,
+   290.0,
+   420.0,
+   430.5,
+   346.5
+  ],
+  "stone island garment dyed": [
+   945.0,
+   945.0,
+   945.0,
+   945.0,
+   945.0
+  ],
+  "legit stone island crincle": [
+   136.5,
+   136.5,
+   136.5,
+   136.5,
+   136.5
+  ],
+  "stone island": [
+   350.0,
+   189.0,
+   150.0,
+   399.0,
+   1400.0,
+   250.0,
+   357.0,
+   273.0,
+   1365.0,
+   300.0,
+   300.0,
+   299.0,
+   2600.0,
+   341.9,
+   619.5,
+   72.2,
+   108.2,
+   63.0,
+   117.4,
+   294.0,
+   262.5,
+   10.2,
+   255.0,
+   350.0,
+   189.0,
+   150.0,
+   399.0,
+   1400.0,
+   357.0,
+   250.0
+  ],
+  "giacca stone island ghostpiece": [
+   520.0,
+   520.0,
+   520.0,
+   520.0
+  ],
+  "stone island piumino taglia": [
+   359.0,
+   359.0,
+   359.0,
+   359.0,
+   359.0
+  ],
+  "giacca stone island": [
+   220.0,
+   490.0,
+   320.0,
+   399.0,
+   799.0,
+   320.0,
+   180.0,
+   220.0,
+   180.0,
+   220.0,
+   490.0,
+   320.0,
+   399.0,
+   799.0,
+   320.0,
+   180.0,
+   220.0,
+   180.0,
+   220.0,
+   490.0,
+   320.0,
+   399.0,
+   799.0,
+   320.0,
+   180.0,
+   220.0,
+   180.0,
+   220.0,
+   490.0,
+   320.0
+  ],
+  "stone island gilet": [
+   350.0,
+   350.0,
+   350.0,
+   350.0,
+   350.0
+  ],
+  "piumino stone island": [
+   400.0,
+   400.0,
+   400.0,
+   400.0,
+   400.0
+  ],
+  "giacca piumino stone island": [
+   370.0,
+   370.0,
+   370.0,
+   370.0,
+   370.0
+  ],
+  "stone island jacket": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "sweatshirt stone island": [
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0
+  ],
+  "hoodies stone island": [
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "sweat stone island": [
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   100.0,
+   100.0,
+   80.0,
+   100.0,
+   100.0,
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   100.0,
+   100.0,
+   80.0,
+   100.0,
+   100.0,
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   100.0
+  ],
+  "stone island vintage knitwear": [
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8
+  ],
+  "polo ralph lauren nike": [
+   2.9,
+   2.9,
+   2.9,
+   2.9,
+   2.9
+  ],
+  "stone island knit sweater": [
+   81.9,
+   81.9,
+   81.9,
+   81.9,
+   81.9
+  ],
+  "stone island pullover polo": [
+   315.0,
+   252.0,
+   315.0,
+   252.0,
+   315.0,
+   252.0,
+   315.0,
+   252.0,
+   315.0
+  ],
+  "vendo casaco ralph lauren": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "saia adolescente ralph lauren": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "vestido utico ralph lauren": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "casaco ralph lauren anos": [
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "armacao culos ralph lauren": [
+   75.0,
+   75.0,
+   75.0,
+   75.0
+  ],
+  "pijama ralph lauren": [
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0
+  ],
+  "puffer ralph lauren": [
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0
+  ],
+  "blus ralph lauren": [
+   125.0,
+   99.0,
+   99.0,
+   125.0,
+   99.0,
+   145.0,
+   125.0,
+   99.0,
+   99.0,
+   125.0,
+   99.0,
+   145.0,
+   125.0,
+   99.0,
+   99.0,
+   125.0,
+   99.0,
+   145.0,
+   125.0,
+   99.0,
+   99.0,
+   125.0,
+   99.0,
+   145.0,
+   125.0,
+   99.0
+  ],
+  "camisola ralph lauren": [
+   10.0,
+   6.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   6.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   6.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   6.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   6.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "vestido como novo ralph": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "casaco polo ralph lauren": [
+   120.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   80.0,
+   80.0,
+   120.0,
+   85.0,
+   80.0,
+   85.0,
+   85.0,
+   120.0,
+   85.0,
+   80.0,
+   120.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   80.0,
+   80.0,
+   120.0,
+   85.0,
+   80.0,
+   85.0,
+   85.0,
+   120.0,
+   85.0,
+   80.0
+  ],
+  "vendo blus homem marca": [
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0
+  ],
+  "vestido ralph lauren 12m": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "bolsa ralph lauren": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "polo ralph lauren tracksuit": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "lonsdale fred perry polo": [
+   13.4,
+   13.4,
+   13.4,
+   13.4
+  ],
+  "polo ralph lauren windbreaker": [
+   109.2,
+   109.2,
+   109.2,
+   109.2
+  ],
+  "detroit ralph lauren style": [
+   30.9
+  ],
+  "harrington polo ralph lauren": [
+   73.5,
+   73.5,
+   73.5,
+   73.5,
+   73.5,
+   73.5,
+   73.5,
+   73.5
+  ],
+  "brady polo ralph lauren": [
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "polo ralph lauren stadium": [
+   2695.0,
+   560.8,
+   515.9,
+   2895.9,
+   1123.5,
+   478.5,
+   500.0,
+   990.0,
+   1096.6,
+   1186.6,
+   499.0,
+   399.0,
+   1123.5,
+   478.5,
+   1140.1,
+   892.4,
+   2801.9,
+   450.5,
+   1049.1,
+   946.0,
+   2578.3,
+   559.0,
+   1140.1,
+   892.4,
+   1049.1,
+   294.0,
+   294.0,
+   294.0,
+   294.0,
+   294.0
+  ],
+  "sale rugby ralph lauren": [
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "ralph lauren rugby w30l32": [
+   8.4,
+   8.4,
+   8.4,
+   8.4,
+   8.4
+  ],
+  "ralph lauren rugby": [
+   6.3,
+   6.3,
+   6.3,
+   6.3,
+   6.3
+  ],
+  "riflov bunda ralph lauren": [
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0
+  ],
+  "giacca bomber ralph lauren": [
+   160.0,
+   160.0,
+   160.0,
+   160.0
+  ],
+  "polo ralph lauren harrington": [
+   139.7,
+   42.0,
+   80.0,
+   80.0,
+   80.0,
+   87.0,
+   139.7,
+   42.0,
+   80.0,
+   80.0,
+   80.0,
+   87.0,
+   139.7,
+   80.0,
+   80.0,
+   80.0,
+   87.0,
+   139.7,
+   80.0,
+   80.0,
+   80.0,
+   87.0,
+   139.7,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "giacca polo ralph lauren": [
+   90.0,
+   95.0,
+   88.0,
+   90.0,
+   95.0,
+   88.0,
+   90.0,
+   95.0,
+   88.0,
+   90.0,
+   95.0,
+   88.0,
+   90.0,
+   95.0
+  ],
+  "giubbotto harrington polo ralph": [
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "giacca harrington polo ralph": [
+   80.0,
+   98.0,
+   80.0,
+   98.0,
+   80.0,
+   98.0,
+   80.0,
+   98.0
+  ],
+  "giubbotto bomber harrington polo": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "giacca ralph lauren reversibile": [
+   82.0,
+   82.0,
+   82.0,
+   82.0
+  ],
+  "giacca ralph lauren harrington": [
+   85.0,
+   85.0,
+   85.0,
+   85.0
+  ],
+  "harrington jacket ralph lauren": [
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "ralph lauren harrington jacket": [
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "uomo armani ralph lauren": [
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0
+  ],
+  "polo maniche lunghe ralph": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "rare ralph lauren rugby": [
+   108.0,
+   108.0,
+   108.0,
+   108.0,
+   108.0
+  ],
+  "polo vintage fred perry": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "polo ralph lauren": [
+   8.5,
+   51.0,
+   8.5,
+   79.9,
+   13.6,
+   10.2,
+   8.5,
+   85.0,
+   4.2,
+   10.2,
+   8.5,
+   8.5,
+   11.9,
+   145.0,
+   145.0,
+   12.0,
+   5.4,
+   115.5,
+   86.1,
+   7.4,
+   15.8,
+   79.0,
+   27.3,
+   27.3,
+   111.1,
+   14.7,
+   252.0,
+   9.0,
+   4.2,
+   77.0
+  ],
+  "polo ralph lauren rugby": [
+   12.6,
+   35.0,
+   139.0,
+   12.6,
+   139.0,
+   12.6,
+   139.0,
+   29.0,
+   12.6,
+   139.0,
+   12.6,
+   139.0
+  ],
+  "ghete adidas fear god": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "adidas fear god carbon": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "adidas fear god atletics": [
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0
+  ],
+  "fato treino essentials tamanho": [
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0
+  ],
+  "adidas adidas fear god": [
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0
+  ],
+  "adidas athletics suede fear": [
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0
+  ],
+  "adidas athletics los angeles": [
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0
+  ],
+  "adidas fear god kos": [
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0
+  ],
+  "adidas fear god los": [
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0
+  ],
+  "adidas fear god grigio": [
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0
+  ],
+  "adidas fear god athletics": [
+   184.5,
+   100.0,
+   105.0,
+   205.0,
+   184.5,
+   100.0,
+   99.0,
+   97.0,
+   99.0,
+   97.0,
+   105.0,
+   205.0,
+   184.5,
+   100.0,
+   105.0,
+   205.0,
+   184.5,
+   100.0,
+   99.0,
+   97.0,
+   99.0,
+   97.0,
+   105.0,
+   205.0,
+   184.5,
+   100.0,
+   105.0,
+   205.0,
+   184.5,
+   100.0
+  ],
+  "pantaloni essentials fear god": [
+   14.0,
+   14.0,
+   14.0,
+   14.0
+  ],
+  "essentials fear god tracksuit": [
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0
+  ],
+  "fear god essentials ss22": [
+   73.3,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0
+  ],
+  "fear god essentials nba": [
+   93.0,
+   120.0,
+   120.0,
+   100.0,
+   120.0,
+   120.0,
+   100.0,
+   120.0,
+   120.0,
+   100.0,
+   120.0,
+   120.0,
+   100.0,
+   120.0
+  ],
+  "fear god essentials fleece": [
+   94.5,
+   94.5,
+   94.5,
+   94.5,
+   94.5
+  ],
+  "fear god essentials fog": [
+   125.8,
+   125.8,
+   141.2,
+   83.8,
+   94.5,
+   130.1,
+   130.1,
+   125.8,
+   94.5,
+   94.5,
+   125.8,
+   125.8,
+   104.8,
+   157.5,
+   94.5,
+   130.1,
+   123.9,
+   157.5,
+   130.1,
+   125.8,
+   125.8,
+   102.9,
+   136.5,
+   125.8,
+   125.8,
+   102.9,
+   136.5,
+   136.5,
+   130.1,
+   123.9
+  ],
+  "hoodie fear god essentials": [
+   40.0,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5
+  ],
+  "essentials fear god hoodie": [
+   70.5,
+   100.0,
+   55.3,
+   70.5,
+   121.0,
+   80.9,
+   64.5,
+   55.3,
+   76.7,
+   70.5,
+   100.0,
+   121.0,
+   80.9,
+   70.5,
+   76.7,
+   70.5,
+   100.0,
+   70.5,
+   76.7,
+   70.5,
+   100.0,
+   70.5,
+   76.7,
+   70.5,
+   100.0,
+   70.5,
+   76.7,
+   70.5,
+   100.0,
+   70.5
+  ],
+  "fear god essentials s22": [
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4
+  ],
+  "fog fear god essentials": [
+   126.0,
+   73.5,
+   150.0,
+   150.0,
+   73.5,
+   157.5,
+   147.0,
+   150.0,
+   147.0,
+   126.0,
+   73.5,
+   150.0,
+   150.0,
+   73.5,
+   157.5,
+   147.0,
+   150.0,
+   147.0,
+   126.0,
+   73.5,
+   150.0,
+   150.0,
+   73.5,
+   157.5,
+   147.0,
+   150.0,
+   147.0,
+   126.0,
+   73.5,
+   150.0
+  ],
+  "completo essentials fear god": [
+   140.0,
+   140.0,
+   140.0,
+   140.0
+  ],
+  "log tipo publicidade oficial": [
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0
+  ],
+  "vendo bolsa lacoste": [
+   135.0,
+   75.0,
+   75.0,
+   75.0,
+   135.0,
+   135.0,
+   75.0,
+   75.0,
+   75.0,
+   135.0,
+   135.0,
+   75.0,
+   75.0,
+   75.0,
+   135.0,
+   135.0,
+   75.0,
+   75.0,
+   75.0,
+   135.0,
+   135.0,
+   75.0
+  ],
+  "polo lacoste muito bom": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "casaco lacoste azul": [
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0
+  ],
+  "casado inverno lacoste": [
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0
+  ],
+  "casaco lacoste": [
+   120.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "alo yoga": [
+   100.0,
+   8.0,
+   104.0,
+   159.6,
+   105.0,
+   172.2,
+   199.5,
+   220.5,
+   172.2,
+   500.0,
+   100.0,
+   8.0,
+   104.0,
+   159.6,
+   105.0,
+   172.2,
+   199.5,
+   220.5,
+   172.2,
+   500.0,
+   100.0,
+   8.0,
+   104.0,
+   159.6,
+   105.0,
+   172.2,
+   199.5,
+   220.5,
+   172.2,
+   500.0
+  ],
+  "alo yoga warrior": [
+   105.0,
+   105.0,
+   105.0,
+   105.0
+  ],
+  "aloyoga airbrush high-waist heart": [
+   94.5,
+   96.6,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6
+  ],
+  "alo yoga high-waist airlift": [
+   59.3,
+   96.0,
+   73.5,
+   98.7,
+   98.7,
+   73.5,
+   98.7,
+   73.5,
+   98.7,
+   98.7,
+   73.5,
+   98.7,
+   73.5,
+   98.7,
+   98.7,
+   73.5,
+   98.7,
+   73.5,
+   98.7,
+   98.7,
+   73.5,
+   98.7,
+   73.5,
+   98.7,
+   98.7
+  ],
+  "jacheta trening adidas ajax": [
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0
+  ],
+  "adidas aeroready costum sport": [
+   37.0
+  ],
+  "bluza adidas fotbal algeria": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "jambiere adidas aeroready 40-42": [
+   5.8,
+   5.8,
+   5.8,
+   5.8,
+   5.8
+  ],
+  "tricou adidas aeroready roz": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "manchester united 2024-25 adidas": [
+   16.0,
+   16.0,
+   16.0,
+   16.0,
+   16.0
+  ],
+  "bluz trening adidas germania": [
+   30.0,
+   30.0,
+   30.0,
+   30.0,
+   30.0
+  ],
+  "tricou sport adidas alb": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "adidas performance": [
+   7.5,
+   7.5,
+   7.5,
+   7.5,
+   7.5
+  ],
+  "adidas adistar byd lightstrike": [
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0
+  ],
+  "adidas adios pro": [
+   95.0,
+   115.0,
+   95.0,
+   115.0,
+   95.0,
+   115.0,
+   95.0,
+   115.0,
+   95.0,
+   115.0
+  ],
+  "raquete padel adidas": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "sapatilhas corrida adidas adizero": [
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0
+  ],
+  "adidas original": [
+   7.0,
+   7.0,
+   7.0,
+   7.0,
+   7.0,
+   7.0,
+   7.0,
+   7.0,
+   7.0
+  ],
+  "cal fato treino adidas": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   18.0,
+   10.0,
+   18.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "sapatilhas adidas crian bom": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "cal adidas 13-14y": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "t-shirt adidas aeroready": [
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0
+  ],
+  "adidas adizero evo": [
+   95.0,
+   109.2,
+   93.5,
+   76.5,
+   80.0,
+   85.0,
+   85.0,
+   90.0,
+   90.0,
+   90.0,
+   85.0,
+   85.0,
+   75.0,
+   75.0,
+   80.0,
+   90.0,
+   85.0,
+   90.0,
+   80.0,
+   110.0,
+   95.0,
+   109.2,
+   93.5,
+   76.5,
+   80.0,
+   85.0,
+   85.0,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "adidas sereno aeroready original": [
+   111.3,
+   111.3,
+   111.3,
+   111.3,
+   111.3
+  ],
+  "adidas terrex primegreen aeroready": [
+   33.6
+  ],
+  "adidas aeroready primegreen": [
+   10.5,
+   10.5,
+   10.5,
+   10.5,
+   10.5
+  ],
+  "adidas estro aeroready": [
+   10.5,
+   10.5
+  ],
+  "adidas performance full-zip track": [
+   34.9,
+   34.9,
+   34.9,
+   34.9,
+   34.9
+  ],
+  "adidas aeroready sereno": [
+   8.4,
+   8.4,
+   8.4,
+   8.4,
+   8.4
+  ],
+  "adidas tiro": [
+   7.4,
+   7.4,
+   7.4,
+   7.4,
+   7.4
+  ],
+  "adidas performance train essentials": [
+   8.4,
+   8.4,
+   8.4,
+   8.4,
+   8.4
+  ],
+  "celtic adidas": [
+   6.3,
+   10.5,
+   6.3,
+   10.5,
+   6.3,
+   10.5,
+   6.3,
+   10.5,
+   6.3,
+   10.5
+  ],
+  "adidas 14y": [
+   11.6,
+   11.6,
+   11.6,
+   11.6,
+   11.6
+  ],
+  "adidas training essentials maternity": [
+   10.5,
+   10.5,
+   10.5,
+   10.5,
+   10.5
+  ],
+  "adidas 11-12": [
+   9.5,
+   9.5,
+   9.5,
+   9.5,
+   9.5
+  ],
+  "adidas predator 15-16": [
+   7.4,
+   7.4,
+   7.4,
+   7.4,
+   7.4
+  ],
+  "adidas bayern munich aeroready": [
+   8.4,
+   8.4,
+   8.4,
+   8.4,
+   8.4
+  ],
+  "adidas predator": [
+   5.4,
+   5.4,
+   5.4,
+   5.4,
+   5.4
+  ],
+  "adidas techfit": [
+   9.5,
+   6.9,
+   7.4,
+   4.7,
+   3.4,
+   3.4,
+   10.0,
+   15.8,
+   15.8,
+   14.7,
+   8.4,
+   11.4,
+   9.5,
+   6.9,
+   7.4,
+   4.7,
+   3.4,
+   3.4,
+   10.0,
+   4.2,
+   15.8,
+   14.7,
+   8.4,
+   11.4,
+   9.5,
+   6.9,
+   7.4,
+   4.7,
+   3.4,
+   3.4
+  ],
+  "adidas": [
+   4.7,
+   7.4,
+   120.0,
+   117.6,
+   204.0,
+   52.5,
+   42.0,
+   92.0,
+   52.5,
+   85.0,
+   85.0,
+   8.5,
+   5.9,
+   8.5,
+   90.0,
+   7.4,
+   4.7,
+   7.4,
+   120.0,
+   117.6,
+   204.0,
+   52.5,
+   42.0,
+   92.0,
+   52.5,
+   85.0,
+   85.0,
+   8.5,
+   5.9,
+   8.5
+  ],
+  "adidas aeroready": [
+   10.5,
+   6.8,
+   5.1,
+   6.1,
+   10.5,
+   2.0,
+   10.5,
+   10.5,
+   6.8,
+   5.1,
+   6.1,
+   10.5,
+   2.0,
+   10.5,
+   10.5,
+   6.8,
+   5.1,
+   6.1,
+   10.5,
+   2.0,
+   10.5,
+   10.5,
+   6.8,
+   5.1,
+   6.1,
+   10.5,
+   2.0,
+   10.5,
+   10.5,
+   6.8
+  ],
+  "funk tri adidas aeroready": [
+   4.9,
+   4.9,
+   4.9,
+   4.9,
+   4.9
+  ],
+  "nsk sportovn kra asy": [
+   2.1,
+   2.1,
+   2.1,
+   2.1,
+   2.1
+  ],
+  "kalhoty adidas entrada tmav": [
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "sportovn kra asy ortky": [
+   10.2,
+   10.2,
+   10.2,
+   10.2,
+   10.2
+  ],
+  "sportovn mikina adidas aeroready": [
+   6.2,
+   6.2,
+   6.2,
+   6.2,
+   6.2
+  ],
+  "sportovn kra asy adidas": [
+   4.1,
+   4.1,
+   4.1,
+   4.1,
+   4.1
+  ],
+  "sportovn tri adidas aeroready": [
+   6.6,
+   6.2,
+   6.6,
+   6.2,
+   6.6,
+   6.2,
+   6.6,
+   6.2,
+   6.6,
+   6.2
+  ],
+  "adidas aeroready modr tri": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "adidas aeroready running primegreen": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "pantaloncino adidas originale": [
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0
+  ],
+  "tshirt adidas originale": [
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0
+  ],
+  "maglia adidas germania jersey": [
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0
+  ],
+  "felpa sportiva adidas aeroready": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "giacca felpa sportiva adidas": [
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0
+  ],
+  "t-shirt sportiva uomo adidas": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "vand sort pantalon scurt": [
+   13.0,
+   13.0,
+   13.0,
+   13.0,
+   13.0
+  ],
+  "pantaloni sport adidas climacool": [
+   14.0,
+   14.0,
+   14.0,
+   14.0,
+   14.0
+  ],
+  "t-shirt adidas climalite": [
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0,
+   5.0
+  ],
+  "top desportivo preto adidas": [
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0
+  ],
+  "tshirt adidas climacool": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "camisola adidas sele cia": [
+   89.0,
+   89.0,
+   89.0,
+   89.0,
+   89.0,
+   89.0,
+   89.0,
+   89.0,
+   89.0
+  ],
+  "adidas vintage star champion": [
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8
+  ],
+  "liverpool adidas home shirt": [
+   189.0,
+   189.0,
+   189.0,
+   189.0,
+   189.0,
+   189.0,
+   189.0,
+   189.0
+  ],
+  "t-shirt tecnica adidas uomo": [
+   10.0
+  ],
+  "pantaloni adidas neri juventus": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "under armour slip speed": [
+   105.0,
+   105.0,
+   105.0,
+   105.0,
+   105.0
+  ],
+  "under armour iso-chill s-m": [
+   7.8,
+   7.8,
+   7.8,
+   7.8,
+   7.8
+  ],
+  "casaco nike original 5-6": [
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "nike tech fleece": [
+   8.5,
+   8.5,
+   8.5,
+   127.5,
+   5.1,
+   8.8,
+   8.8,
+   5.9,
+   90.0,
+   199.0,
+   173.3,
+   10.2,
+   90.0,
+   10.0,
+   115.0,
+   100.0,
+   90.0,
+   125.0,
+   14.7,
+   42.0,
+   10.5,
+   8.5,
+   8.5,
+   8.5,
+   127.5,
+   5.1,
+   8.8,
+   8.8,
+   5.9,
+   90.0
+  ],
+  "nike black hooded tracksuit": [
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0
+  ],
+  "casaco nike preto": [
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "supreme nike varsity jacket": [
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0
+  ],
+  "casaco nike sportswear club": [
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0
+  ],
+  "nike fato treino novo": [
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0
+  ],
+  "nike casaco": [
+   6.3,
+   6.3,
+   6.3,
+   6.3,
+   6.3
+  ],
+  "stone island daunenjacke large": [
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0
+  ],
+  "stone island regenjacke": [
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0
+  ],
+  "stone island sweatjacke": [
+   199.0,
+   199.0,
+   199.0,
+   199.0,
+   199.0
+  ],
+  "stone island saia doppia": [
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0
+  ],
+  "stone island shado project": [
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0
+  ],
+  "stone island jacke neuwertig": [
+   300.0,
+   300.0,
+   300.0,
+   300.0,
+   300.0
+  ],
+  "stone island jacke xxl": [
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0
+  ],
+  "stone island puffer": [
+   132.0,
+   132.0,
+   132.0,
+   132.0,
+   132.0
+  ],
+  "jacken stone island": [
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0
+  ],
+  "stone island winterjacke": [
+   550.0,
+   375.0,
+   370.0,
+   550.0,
+   375.0,
+   370.0,
+   550.0,
+   375.0,
+   370.0,
+   550.0,
+   375.0,
+   370.0,
+   550.0,
+   375.0,
+   370.0
+  ],
+  "stone island daunenjacke": [
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0,
+   395.0
+  ],
+  "stone island softshell jacke": [
+   299.0,
+   369.0,
+   299.0,
+   369.0,
+   299.0,
+   369.0,
+   299.0,
+   369.0,
+   299.0
+  ],
+  "stone island jacke": [
+   275.0,
+   370.0,
+   399.0,
+   760.0,
+   1200.0,
+   275.0,
+   370.0,
+   399.0,
+   760.0,
+   1200.0,
+   275.0,
+   370.0,
+   399.0,
+   760.0,
+   1200.0,
+   275.0,
+   370.0,
+   399.0,
+   760.0,
+   1200.0,
+   275.0,
+   370.0,
+   399.0
+  ],
+  "vintage stone island tela": [
+   3756.7,
+   900.0,
+   900.0,
+   3594.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0
+  ],
+  "stone island nne jacke": [
+   190.0,
+   190.0,
+   190.0,
+   190.0,
+   190.0
+  ],
+  "stone island shadow project": [
+   450.0,
+   260.0,
+   380.0,
+   500.0,
+   1049.8,
+   630.0,
+   360.0,
+   450.0,
+   360.0,
+   340.0,
+   380.0,
+   450.0,
+   260.0,
+   380.0,
+   500.0,
+   1049.8,
+   630.0,
+   360.0,
+   450.0,
+   360.0,
+   340.0,
+   380.0,
+   450.0,
+   260.0,
+   380.0,
+   500.0,
+   1049.8,
+   630.0,
+   360.0,
+   450.0
+  ],
+  "ralph lauren wintersport daunenjacke": [
+   75.0,
+   75.0
+  ],
+  "ralph lauren herren daunenjacke": [
+   280.0,
+   280.0
+  ],
+  "ralph lauren puffer": [
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0
+  ],
+  "polo ralph lauren double": [
+   90.0,
+   90.0,
+   51.1,
+   75.0,
+   90.0,
+   90.0,
+   195.0,
+   51.1,
+   75.0,
+   88.2,
+   90.0,
+   90.0,
+   195.0,
+   51.1,
+   90.0,
+   90.0,
+   195.0,
+   90.0
+  ],
+  "polo ralph lauren jacke": [
+   284.5,
+   142.3,
+   100.0,
+   90.0,
+   100.0,
+   90.0,
+   88.0,
+   75.0,
+   250.0,
+   100.0,
+   90.0,
+   100.0,
+   90.0,
+   88.0,
+   75.0,
+   250.0,
+   100.0,
+   90.0,
+   100.0,
+   90.0,
+   88.0,
+   75.0,
+   250.0,
+   100.0,
+   100.0,
+   90.0,
+   88.0,
+   75.0,
+   250.0,
+   100.0
+  ],
+  "polo ralph lauren packable": [
+   179.0,
+   179.0,
+   179.0,
+   179.0,
+   179.0,
+   179.0,
+   179.0,
+   179.0
+  ],
+  "ralph lauren polo denim": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "polo ralph lauren lederjacke": [
+   600.0,
+   600.0,
+   250.0,
+   600.0,
+   600.0,
+   250.0,
+   600.0,
+   600.0,
+   250.0,
+   600.0,
+   600.0,
+   600.0
+  ],
+  "double ralph lauren rrl": [
+   410.0,
+   410.0,
+   410.0,
+   410.0,
+   410.0
+  ],
+  "ralph lauren gillet": [
+   99.0,
+   99.0,
+   99.0,
+   99.0,
+   99.0
+  ],
+  "gap kleid ralph lauren": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "vintage lacoste collegejacke": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "lacoste harrington-jacke herren beige": [
+   79.0,
+   79.0,
+   79.0,
+   79.0,
+   79.0
+  ],
+  "lacoste bodywarmer": [
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0
+  ],
+  "lacoste strickjacke herren cardigan": [
+   99.0,
+   99.0,
+   99.0,
+   99.0,
+   99.0
+  ],
+  "lacoste daunenwendejacke": [
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "supreme lacoste windjacke peach": [
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0
+  ],
+  "lacoste jacke": [
+   100.0,
+   120.0,
+   90.0,
+   100.0,
+   120.0,
+   90.0,
+   100.0,
+   120.0,
+   90.0,
+   100.0,
+   120.0,
+   90.0,
+   100.0,
+   120.0,
+   90.0
+  ],
+  "skijacke columbia titanium": [
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0
+  ],
+  "columbia herrenjacke neu": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
   ]
  },
  "meta": {
-  "bazos:sk:198783175": {
-   "model": "columbia peakfreak iii outdry",
-   "seller": "",
-   "photos": [
-    "https://www.bazos.sk/img/1/175/198783175.jpg"
-   ],
-   "title": "COLUMBIA PEAKFREAK III OUTDRY",
-   "url": "https://oblecenie.bazos.sk/inzerat/198783175/columbia-peakfreak-iii-outdry.php",
-   "brand": "Columbia",
-   "price": 49.0,
-   "currency": "EUR",
-   "lang": "en",
-   "eur": 49.0
-  },
-  "olx:pt:665243989": {
-   "model": "sweat stone island",
-   "seller": "Ines",
-   "photos": [
-    "https://ireland.apollo.olxcdn.com:443/v1/files/odyd91wzznl03-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/b9o1y1z2cmgz1-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/5nsmfkuapxv42-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/o9fkdruyhgqp2-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/qkg7onr6ypuc1-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/s6wanxativs42-PT/image;s=800x800"
-   ],
-   "title": "Sweat Stone Island",
-   "url": "https://www.olx.pt/d/anuncio/sweat-stone-island-IDJ1ilL.html",
-   "brand": "Stone Island",
-   "price": 60.0,
-   "currency": "EUR",
-   "lang": "pt",
-   "eur": 60.0
-  },
-  "olx:bg:149258894": {
-   "model": "ralph lauren jack wolfskin",
-   "seller": "Vladimir",
-   "photos": [
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/ck8ffyhhqxa5-BG/image;s=800x800",
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/ad4gme2fjer92-BG/image;s=800x800",
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/sco5id62yy21-BG/image;s=800x800",
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/zvpuqhbd5bxk3-BG/image;s=800x800",
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/ykh26smfkiu03-BG/image;s=800x800"
-   ],
-   "title": "Ralph lauren / jack wolfskin / helly hansen / bergans / nb / \u0435\u0441\u0435\u043d\u043d\u043e \u044f\u043a\u0435",
-   "url": "https://www.olx.bg/d/ad/ralph-lauren-jack-wolfskin-helly-hansen-bergans-nb-esenno-yake-CID655-IDa6h3v.html",
-   "brand": "Ralph Lauren",
-   "price": 39.0,
-   "currency": "EUR",
-   "lang": "en",
-   "eur": 39.0
-  },
-  "olx:ua:942828040": {
-   "model": "polo ralph lauren harrington",
-   "seller": "\u0413\u0435\u043d\u043d\u0430\u0434\u0456\u0439",
-   "photos": [
-    "https://ireland.apollo.olxcdn.com:443/v1/files/pyk2ijjtwqap1-UA/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/i3vbhwi88lyh3-UA/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/1j9h5yd18mds1-UA/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/ksktd2vlbkmp1-UA/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/4q2kn8fz7pcl3-UA/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/j65tyqz7de6u3-UA/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/3h0dn2yuxkqo-UA/image;s=800x800"
-   ],
-   "title": "\u041a\u0443\u0440\u0442\u043a\u0430 Polo Ralph Lauren Harrington Jacket [vintage]",
-   "url": "https://www.olx.ua/d/uk/obyavlenie/kurtka-polo-ralph-lauren-harrington-jacket-vintage-ID11O0DS.html",
-   "brand": "Ralph Lauren",
-   "price": 2000.0,
-   "currency": "UAH",
-   "lang": "en",
-   "eur": 42.0
-  },
-  "olx:bg:145751796": {
-   "model": "essentials hoodie",
-   "seller": "ivokirykov",
-   "photos": [
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/2sxg45gl2lbu2-BG/image;s=800x800",
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/zjml1lkvt1s71-BG/image;s=800x800",
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/sg61qv9c3tr8-BG/image;s=800x800",
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/hf49ch4t9c6w1-BG/image;s=800x800",
-    "https://frankfurt.apollo.olxcdn.com:443/v1/files/sp98limjwd4h-BG/image;s=800x800"
-   ],
-   "title": "Essentials hoodie",
-   "url": "https://www.olx.bg/d/ad/essentials-hoodie-CID655-ID9RyHq.html",
-   "brand": "Essentials",
-   "price": 40.9,
-   "currency": "EUR",
-   "lang": "en",
-   "eur": 40.9
-  },
-  "olx:pt:663097039": {
-   "model": "malas lacoste vermelhas",
-   "seller": "Mafalda Turella",
-   "photos": [
-    "https://ireland.apollo.olxcdn.com:443/v1/files/9znsvx1je738-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/ybvu53zomcgk-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/mrsuusgxtdtk2-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/xg8koy2zgvdd3-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/k5e5kxw6ynf53-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/yre5stf4pz7q2-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/u8ufhndndk1i3-PT/image;s=800x800",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/bg62vwjkf2k82-PT/image;s=800x800"
-   ],
-   "title": "Malas lacoste vermelhas",
-   "url": "https://www.olx.pt/d/anuncio/malas-lacoste-vermelhas-IDIShPx.html",
-   "brand": "Lacoste",
-   "price": 50.0,
-   "currency": "EUR",
-   "lang": "pt",
-   "eur": 50.0
-  },
   "olx:ro:313216877": {
    "model": "adidas adizero performance original",
    "seller": "Matei",
@@ -68583,6 +68741,121 @@
    "currency": "EUR",
    "lang": "de",
    "eur": 45.0
+  },
+  "olx:ua:944659654": {
+   "model": "nike sportswear rally jogger",
+   "seller": "Aleg",
+   "photos": [
+    "https://ireland.apollo.olxcdn.com:443/v1/files/n9e1g3giougn-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/jzpt94rvw83f2-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/wpvxpfp9md0r2-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/8z4zmbutyy603-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/l4fzyon1ift2-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/t83dv5clbxyz1-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/akh5qemmyc793-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/ub7zh1reyna81-UA/image;s=800x800"
+   ],
+   "title": "\u0421\u043f\u043e\u0440\u0442\u0438\u0432\u043d\u0456 \u0428\u0442\u0430\u043d\u0438 Nike Sportswear Rally Jogger Pants Originals",
+   "url": "https://www.olx.ua/d/uk/obyavlenie/sportivn-shtani-nike-sportswear-rally-jogger-pants-originals-ID11WH82.html",
+   "brand": "Nike",
+   "price": 2100.0,
+   "currency": "UAH",
+   "lang": "en",
+   "eur": 44.1
+  },
+  "olx:ua:944659393": {
+   "model": "nike sportswear modern pullover",
+   "seller": "Aleg",
+   "photos": [
+    "https://ireland.apollo.olxcdn.com:443/v1/files/y79yb27d0sw23-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/k76puapsb8ke1-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/36ganmwoo76o2-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/a4xafh2wbpiu1-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/k1baicqqaf341-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/kht58h84jao8-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/xa591a8kvv5y1-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/dw5sp69u98693-UA/image;s=800x800"
+   ],
+   "title": "\u041a\u043e\u0444\u0442\u0430 Nike Men's Sportswear Modern Pullover French Terry Hoodie Originals",
+   "url": "https://www.olx.ua/d/uk/obyavlenie/kofta-nike-mens-sportswear-modern-pullover-french-terry-hoodie-originals-ID11WH3P.html",
+   "brand": "Nike",
+   "price": 2100.0,
+   "currency": "UAH",
+   "lang": "en",
+   "eur": 44.1
+  },
+  "olx:ua:916607306": {
+   "model": "detroit ralph lauren style",
+   "seller": "Kyoraku Shunsui",
+   "photos": [
+    "https://ireland.apollo.olxcdn.com:443/v1/files/wxdtnijqlpro-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/ehqykcvtm2i51-UA/image;s=800x800",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/hc1o3dc26vn72-UA/image;s=800x800"
+   ],
+   "title": "\u0425\u0430\u0440\u0456\u043d\u0433\u0442\u043e\u043d detroit \u0441\u0442\u0440\u0438\u0442\u0432\u0438\u0440 ralph lauren style \u0432\u0438\u043d\u0442\u0430\u0436 active jacket",
+   "url": "https://www.olx.ua/d/uk/obyavlenie/harngton-detroit-stritvir-ralph-lauren-style-vintazh-active-jacket-ID101ZqO.html",
+   "brand": "Ralph Lauren",
+   "price": 1470.0,
+   "currency": "UAH",
+   "lang": "en",
+   "eur": 30.87
+  },
+  "olx:ro:310856531": {
+   "model": "adidas aeroready costum sport",
+   "seller": "Ksenia",
+   "photos": [
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/evnuh10ipyby2-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/anky31vnjfcz2-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/xl29r5hgp4un-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/451va69npnli1-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/k1sdb2hh3k1v-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/oi3wi42bfnm02-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/uof9no26qh442-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/wgggftmlvarw-RO/image;s=800x800"
+   ],
+   "title": "Adidas Aeroready Costum de sport baieti 11-12 ani 152cm cu etichete",
+   "url": "https://www.olx.ro/d/oferta/adidas-aeroready-costum-de-sport-baieti-11-12-ani-152cm-cu-etichete-IDl2jZ1.html",
+   "brand": "Adidas",
+   "price": 185.0,
+   "currency": "RON",
+   "lang": "en",
+   "eur": 37.0
+  },
+  "olx:ro:312029424": {
+   "model": "manchester united 2024-25 adidas",
+   "seller": "Radu",
+   "photos": [
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/z3dw0by5jgs23-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/yxc6ycwxs3px1-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/s01lvtwpznpq1-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/bjwa7j4sovg51-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/iqyndizvpvlr2-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/73s1s1kql73n-RO/image;s=800x800"
+   ],
+   "title": "Manchester United 2024-25 Adidas Third Kit sort copii",
+   "url": "https://www.olx.ro/d/oferta/manchester-united-2024-25-adidas-third-kit-sort-copii-IDl7f6E.html",
+   "brand": "Adidas",
+   "price": 80.0,
+   "currency": "RON",
+   "lang": "en",
+   "eur": 16.0
+  },
+  "olx:ro:312935789": {
+   "model": "bluz trening adidas germania",
+   "seller": "Adrian",
+   "photos": [
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/dy5g6r1xkili2-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/nicevfrzindp3-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/05rt0uw3pb2z2-RO/image;s=800x800",
+    "https://frankfurt.apollo.olxcdn.com:443/v1/files/kqokp1tp080f2-RO/image;s=800x800"
+   ],
+   "title": "Bluz\u0103 de trening Adidas Germania (DFB) \u2013 Original\u0103, m\u0103rimea S, AEROREADY",
+   "url": "https://www.olx.ro/d/oferta/bluza-de-trening-adidas-germania-dfb-originala-marimea-s-aeroready-IDlb2Tr.html",
+   "brand": "Adidas",
+   "price": 150.0,
+   "currency": "RON",
+   "lang": "en",
+   "eur": 30.0
   }
  },
  "stats": {
@@ -68697,7 +68970,7 @@
   "underarmor": 314,
   "underarmour storm": 192,
   "polo ralph lauren made in usa": 3516,
-  "nike sportswear": 2046,
+  "nike sportswear": 2048,
   "polo sport": 2596,
   "cable knit ralph lauren": 3405,
   "ralph lauren rugby": 2251,
@@ -68742,7 +69015,7 @@
   "adidas fear of god athletics": 694,
   "ua project rock": 1288,
   "polo rl": 1990,
-  "harrington ralph lauren": 1489,
+  "harrington ralph lauren": 1490,
   "fear of god essentials": 1402,
   "lacoste big croco": 485,
   "lacoste veste": 418,
@@ -68766,7 +69039,7 @@
   "essentials smoke": 225,
   "essentials sweatpants": 673,
   "alo airbrush": 737,
-  "adidas aeroready": 4233,
+  "adidas aeroready": 4236,
   "essentials cement": 212,
   "raso gommato": 273,
   "purple label": 1211,
@@ -69012,556 +69285,10 @@
   "ebay:us:v1|287366102744|0"
  ],
  "day": {
-  "scanned": 437718,
-  "alerts": 2694
+  "scanned": 441326,
+  "alerts": 2700
  },
  "pm": {
-  "nike pl-fld jkt fb8185-010@olx:ua": [
-   144.9
-  ],
-  "nike pl-fld parka dr9609-247@olx:ua": [
-   121.8
-  ],
-  "nike pl-fld parka fb8189-010@olx:ua": [
-   149.1
-  ],
-  "nike pl-fld parka@olx:ua": [
-   147.0
-  ],
-  "nike pl-fld jkt black@olx:ua": [
-   159.6,
-   167.0,
-   140.7,
-   167.0,
-   178.5,
-   167.0,
-   167.0,
-   159.6,
-   140.7,
-   178.5
-  ],
-  "nike pant taper@olx:ua": [
-   121.8
-  ],
-  "nike syn clssc jkt@olx:ua": [
-   126.0,
-   113.4,
-   133.3
-  ],
-  "nike club parka max@olx:ua": [
-   147.0
-  ],
-  "nike park26 fall jkt@subito": [
-   99.0
-  ],
-  "nike fast mid-rise graphic@olx:ua": [
-   10.5
-  ],
-  "nike icnclsh fast tight@olx:ua": [
-   3.8
-  ],
-  "nike dri-fit epic fast@olx:ua": [
-   12.6
-  ],
-  "nike yoga running pants@willhaben": [
-   10.0
-  ],
-  "under armour qualifier run@olx:ua": [
-   9.2
-  ],
-  "under armour venture hybrid@olx:ua": [
-   126.0
-  ],
-  "under armour tech hybrid@olx:ua": [
-   4.6
-  ],
-  "under armour fitted hybrid@olx:ua": [
-   81.9
-  ],
-  "pantaloni schi columbia titanium@olx:ro": [
-   80.0
-  ],
-  "vand geaca columbia titanium@olx:ro": [
-   80.0
-  ],
-  "pantaloni scurti columbia titanium@olx:ro": [
-   10.0
-  ],
-  "geac ski schi columbia@olx:ro": [
-   156.0
-  ],
-  "bocanci columbia titanium daska@olx:ro": [
-   90.0
-  ],
-  "columbia titanium original xxl@olx:bg": [
-   160.0
-  ],
-  "columbia titanium@olx:bg": [
-   150.0,
-   150.0,
-   150.0,
-   120.0,
-   76.7
-  ],
-  "columbia titanium omni-heat thinsulate@olx:ua": [
-   88.2
-  ],
-  "columbia titanium puffer winter@olx:ua": [
-   79.8
-  ],
-  "columbia titanium platinum peak@olx:ua": [
-   116.6
-  ],
-  "columbia titanium@olx:ua": [
-   9.5,
-   8.4,
-   10.9,
-   105.0
-  ],
-  "wasserdichte outdoorbekleidung mit omni-heat-@willhaben": [
-   90.0
-  ],
-  "msk sportovn bunda columbia@bazos:cz": [
-   6.2
-  ],
-  "tuta columbia titanium@subito": [
-   220.0
-  ],
-  "giacca sci snowboard columbia@subito": [
-   95.0
-  ],
-  "giacca columbia titanium@subito": [
-   100.0
-  ],
-  "leggings nike running dri-fit@olx:pt": [
-   11.0
-  ],
-  "nike leggings@willhaben": [
-   5.0
-  ],
-  "nike air force grey@olx:ro": [
-   90.0
-  ],
-  "nike air max navy@olx:bg": [
-   153.4
-  ],
-  "nis novos estrear nike@olx:pt": [
-   100.0
-  ],
-  "nike mind summit white@olx:pt": [
-   120.0
-  ],
-  "nike blazer low off-white@olx:pt": [
-   140.0,
-   140.0,
-   140.0,
-   140.0,
-   140.0,
-   140.0
-  ],
-  "sapatilhas nike crian@olx:pt": [
-   7.0
-  ],
-  "nike shox white@olx:pt": [
-   120.0
-  ],
-  "nike air force low@olx:pt": [
-   185.0
-  ],
-  "nike air 90s big@olx:ua": [
-   10.5
-  ],
-  "nike aeroswift petrol farbe@willhaben": [
-   10.0
-  ],
-  "barcelona neymar third player@willhaben": [
-   150.0
-  ],
-  "nike one piece graphic@bazos:cz": [
-   89.6
-  ],
-  "nike air force all@bazos:sk": [
-   85.0
-  ],
-  "nuove mai indossate nike@subito": [
-   90.0
-  ],
-  "nike jordan alaska numero@subito": [
-   230.0
-  ],
-  "nike air force con@subito": [
-   99.0
-  ],
-  "nike mercurial superfly cr7@subito": [
-   350.0
-  ],
-  "nike vapormax off-white black@subito": [
-   300.0
-  ],
-  "nike mid white lobster@subito": [
-   120.0
-  ],
-  "nike air max off-white@subito": [
-   230.0
-  ],
-  "nike dunk@subito": [
-   120.0
-  ],
-  "nike tech shori knit@willhaben": [
-   75.0,
-   75.0
-  ],
-  "nike jacke anorak nner@willhaben": [
-   100.0,
-   100.0
-  ],
-  "nike jacke windrunner@willhaben": [
-   80.0,
-   80.0
-  ],
-  "nike hoodie tech fleece@willhaben": [
-   80.0,
-   80.0
-  ],
-  "nike wintwrjacke@willhaben": [
-   160.0,
-   160.0
-  ],
-  "nike therma fit loose@willhaben": [
-   100.0,
-   100.0
-  ],
-  "nike sportswear swoosh series@willhaben": [
-   129.0,
-   129.0
-  ],
-  "nike winterjacke therma-fit@willhaben": [
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
-  "stone island pullover@willhaben": [
-   95.0
-  ],
-  "stone island vintage pulli@willhaben": [
-   150.0
-  ],
-  "originale vintage stone island@willhaben": [
-   590.0
-  ],
-  "designer kleidungspaket stone island@willhaben": [
-   999.0
-  ],
-  "stone island giaccone@subito": [
-   550.0
-  ],
-  "stone island marina italy@olx:ua": [
-   100.8
-  ],
-  "stone island big logo@olx:ua": [
-   79.8
-  ],
-  "stone island daunengilet schwarz@willhaben": [
-   85.0
-  ],
-  "stone island daunengilet rot@willhaben": [
-   85.0
-  ],
-  "stone island zip-sweatshirt special@willhaben": [
-   160.0
-  ],
-  "designer caps off-white stone@willhaben": [
-   75.0
-  ],
-  "stone island hoodie hellgrau@willhaben": [
-   120.0
-  ],
-  "stone island hoodie wei@willhaben": [
-   120.0
-  ],
-  "stone island strickpullover grau@willhaben": [
-   200.0
-  ],
-  "t-shirt stone island marina@subito": [
-   89.0
-  ],
-  "giacca giaccone stone island@subito": [
-   150.0
-  ],
-  "ralph lauren bear sweater@willhaben": [
-   90.0
-  ],
-  "ralph lauren woll kaschmir@willhaben": [
-   90.0
-  ],
-  "original polo ralph lauren@willhaben": [
-   120.0
-  ],
-  "reserviert neu original polo@willhaben": [
-   79.0
-  ],
-  "neu neu mit etikett@willhaben": [
-   139.0
-  ],
-  "polo ralph lauren polo@willhaben": [
-   129.0,
-   149.0
-  ],
-  "strickpullover polo ralph lauren@willhaben": [
-   220.0
-  ],
-  "polo ralph lauren pullover@willhaben": [
-   95.0
-  ],
-  "polo ralph lauren original@olx:ro": [
-   100.0
-  ],
-  "blugi reworked polo ralph@olx:ro": [
-   93.8
-  ],
-  "polo ralph lauren barbati@olx:ro": [
-   12.0
-  ],
-  "camasa polo ralph lauren@olx:ro": [
-   79.8
-  ],
-  "polo ralph lauren@olx:ro": [
-   10.0,
-   120.0,
-   33.8,
-   10.0,
-   120.0
-  ],
-  "tricou polo polo ralph@olx:ro": [
-   100.0
-  ],
-  "polo ralph lauren pique@olx:bg": [
-   90.5
-  ],
-  "polo ralph lauren cotton@olx:bg": [
-   80.3,
-   77.0
-  ],
-  "polo ralph lauren chief@olx:pt": [
-   40.0
-  ],
-  "ralph lauren polo golf@olx:ua": [
-   8.4
-  ],
-  "polo ralph lauren long@olx:ua": [
-   86.1
-  ],
-  "ralph lauren polo custom@olx:ua": [
-   9.5,
-   10.5,
-   13.7
-  ],
-  "ralph lauren polo uhr@willhaben": [
-   70.0
-  ],
-  "polo ralph lauren plain@willhaben": [
-   15.0
-  ],
-  "polo ralph lauren sweater@willhaben": [
-   110.0
-  ],
-  "polo ralph lauren bikerstiefel@willhaben": [
-   490.0
-  ],
-  "ralph lauren puffer@willhaben": [
-   110.0,
-   110.0
-  ],
-  "polo ralph lauren woll-kaschmir@willhaben": [
-   170.0
-  ],
-  "polo ralph lauren double@willhaben": [
-   90.0,
-   90.0
-  ],
-  "polo ralph lauren t-shirt@willhaben": [
-   10.0
-  ],
-  "polo ralph lauren blu@subito": [
-   100.0
-  ],
-  "polo ralph lauren verde@subito": [
-   100.0
-  ],
-  "camicia polo ralph lauren@subito": [
-   14.0
-  ],
-  "fear god essential@willhaben": [
-   120.0
-  ],
-  "essentials schwarzes jogging-hoodie-set@willhaben": [
-   105.0
-  ],
-  "essentials electricity@willhaben": [
-   10.0
-  ],
-  "essentials hoodie oace true@willhaben": [
-   75.0
-  ],
-  "lacoste tennis@olx:bg": [
-   86.0
-  ],
-  "casaco lacoste verde@olx:pt": [
-   90.0
-  ],
-  "casaco bomber lacoste@olx:pt": [
-   140.0
-  ],
-  "perfume lacoste viva@olx:pt": [
-   35.0
-  ],
-  "relogio lacoste como novo@olx:pt": [
-   75.0
-  ],
-  "lacoste sport ultra dry@olx:ua": [
-   6.3
-  ],
-  "vintage lacoste timeless eau@willhaben": [
-   120.0
-  ],
-  "vintage lacoste sweater dunkelgrau@willhaben": [
-   40.0
-  ],
-  "vintage lacoste collegejacke@willhaben": [
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
-  "vintage lacoste cartbag golftasche@willhaben": [
-   200.0
-  ],
-  "lacoste poloshirt blau kurzarm@willhaben": [
-   25.0
-  ],
-  "lacoste polo-shirt 8-9 jahre@willhaben": [
-   4.0
-  ],
-  "lacoste herren polo shirt@willhaben": [
-   20.0
-  ],
-  "lacoste herren poloshirt@willhaben": [
-   15.0
-  ],
-  "poloshirts lacoste@willhaben": [
-   25.0
-  ],
-  "alo yoga leggins@willhaben": [
-   45.0
-  ],
-  "alo yoga open leg@willhaben": [
-   69.0
-  ],
-  "alo yoga herrenhose@willhaben": [
-   80.0
-  ],
-  "leggings alo yoga@willhaben": [
-   110.0
-  ],
-  "jacke alo yoga@willhaben": [
-   190.0
-  ],
-  "alo yoga jacke@willhaben": [
-   100.0,
-   115.0
-  ],
-  "tricou adidas originals mexic@olx:ro": [
-   84.0
-  ],
-  "geaca adidas myshelter cold@olx:ro": [
-   129.8
-  ],
-  "geaca adidas real madrid@olx:ro": [
-   109.8
-  ],
-  "colant copi adidas techfit@olx:ro": [
-   10.0
-  ],
-  "tricou adidas techfit@olx:ro": [
-   8.0
-  ],
-  "colan dam adidas techfit@olx:ro": [
-   7.0
-  ],
-  "bluza tricou adidas compression@olx:ro": [
-   10.0
-  ],
-  "adidas techfit@olx:ro": [
-   10.0
-  ],
-  "adidas bluza compresie@olx:ro": [
-   10.0
-  ],
-  "adidas ultraboost heat rdy@olx:bg": [
-   72.0
-  ],
-  "adidas heat rdy@olx:bg": [
-   100.0
-  ],
-  "adidas dropset trainer@olx:bg": [
-   100.0
-  ],
-  "adidas heat rdy pureboost@olx:bg": [
-   92.0
-  ],
-  "nike under armour adidas@olx:bg": [
-   5.0
-  ],
-  "adidas performance techfit training@olx:bg": [
-   10.2
-  ],
-  "adidas t-shirt nova com@olx:pt": [
-   9.0
-  ],
-  "adidas original@olx:pt": [
-   7.0,
-   7.0
-  ],
-  "camisola sweat adidas@olx:pt": [
-   15.0
-  ],
-  "corta vento adidas@olx:pt": [
-   30.0
-  ],
-  "cal pretos adidas@olx:pt": [
-   10.0
-  ],
-  "adidas t-shirt preta@olx:pt": [
-   10.0
-  ],
-  "t-shirt preta adidas@olx:pt": [
-   5.0
-  ],
-  "chuteiras sapatilhas original nike@olx:pt": [
-   45.0
-  ],
-  "chuteiras menino adidas techfit@olx:pt": [
-   6.0
-  ],
-  "tshirt adidas@olx:pt": [
-   5.0
-  ],
-  "adidas home gym multiesta@olx:pt": [
-   450.0
-  ],
-  "raquete adidas adpower ctrl@olx:pt": [
-   115.0
-  ],
-  "nis adidas advantage@olx:pt": [
-   10.0
-  ],
-  "adidas trailcross gtx novas@olx:pt": [
-   90.0
-  ],
-  "nis adidas menino@olx:pt": [
-   10.0
-  ],
   "adidas real madrid authentic@olx:ua": [
    73.5
   ],
@@ -69619,16 +69346,6 @@
    7.4,
    4.7
   ],
-  "adidas techfit@olx:kz": [
-   3.4,
-   3.4,
-   3.4,
-   3.4,
-   3.4,
-   3.4,
-   3.4,
-   3.4
-  ],
   "funk triko adidas techfit@bazos:cz": [
    10.2
   ],
@@ -69680,16 +69397,8 @@
   "pantaloni scur adidas response@olx:ro": [
    14.0
   ],
-  "t-shirt adidas climalite@olx:pt": [
-   5.0,
-   5.0
-  ],
   "shirt adidas climalite@olx:pt": [
    7.0
-  ],
-  "camisola adidas sele cia@olx:pt": [
-   89.0,
-   89.0
   ],
   "casaco jacket running adidas@olx:pt": [
    9.0
@@ -69892,14 +69601,6 @@
   "nike therma-fit adv@willhaben": [
    90.0
   ],
-  "pantaloni running nike dri-fit@subito": [
-   12.0,
-   12.0,
-   12.0,
-   12.0,
-   12.0,
-   12.0
-  ],
   "under armour valsetz rts@olx:bg": [
    100.0
   ],
@@ -70017,16 +69718,6 @@
   "nike vomero plus@olx:pt": [
    100.0
   ],
-  "original nike air trainer@olx:pt": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
   "nis usados timo estado@olx:pt": [
    80.0
   ],
@@ -70091,14 +69782,6 @@
   ],
   "nike 90s vintage trackpants@olx:ua": [
    11.6
-  ],
-  "nike sportswear black faux@olx:ua": [
-   70.4,
-   70.4,
-   70.4,
-   70.4,
-   70.4,
-   70.4
   ],
   "nike big logo nike@olx:ua": [
    9.4,
@@ -70296,16 +69979,6 @@
   "stone island ice jacket@subito": [
    300.0
   ],
-  "stone island daunenjacke large@willhaben": [
-   220.0,
-   220.0,
-   220.0,
-   220.0,
-   220.0,
-   220.0,
-   220.0,
-   220.0
-  ],
   "stone island wollpullover herren@willhaben": [
    89.0
   ],
@@ -70383,22 +70056,6 @@
   "polo ralph lauren country@olx:ua": [
    9.5
   ],
-  "ralph lauren wintersport daunenjacke@willhaben": [
-   75.0
-  ],
-  "polo ralph lauren lederjacke@willhaben": [
-   600.0,
-   600.0,
-   250.0,
-   600.0,
-   600.0,
-   250.0,
-   600.0,
-   600.0,
-   250.0,
-   600.0,
-   600.0
-  ],
   "set skateboard deck ralph@subito": [
    315.0
   ],
@@ -70449,26 +70106,6 @@
   "compleu essentials crem premium@olx:ro": [
    80.0
   ],
-  "essentials fear god tracksuit@olx:bg": [
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0
-  ],
-  "fato treino essentials tamanho@olx:pt": [
-   124.0,
-   124.0,
-   124.0,
-   124.0,
-   124.0,
-   124.0,
-   124.0,
-   124.0
-  ],
   "cal bombazine essentials modalfa@olx:pt": [
    10.0
   ],
@@ -70510,16 +70147,6 @@
   ],
   "lacoste camisa@olx:pt": [
    85.0
-  ],
-  "casado inverno lacoste@olx:pt": [
-   125.0,
-   125.0,
-   125.0,
-   125.0,
-   125.0,
-   125.0,
-   125.0,
-   125.0
   ],
   "polo lacoste@olx:pt": [
    10.0
@@ -70736,16 +70363,6 @@
   "sweatshirt nike vermelha@olx:pt": [
    10.0,
    10.0
-  ],
-  "supreme nike varsity jacket@olx:pt": [
-   750.0,
-   750.0,
-   750.0,
-   750.0,
-   750.0,
-   750.0,
-   750.0,
-   750.0
   ],
   "top nike preto vermelho@olx:pt": [
    5.0
@@ -71082,20 +70699,6 @@
   ],
   "supreme nike dunk low@olx:pt": [
    200.0
-  ],
-  "dunk low nike off-white@olx:pt": [
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0,
-   149.0
   ],
   "nike air force off@olx:pt": [
    175.0,
@@ -71491,16 +71094,6 @@
   ],
   "original stone island light@willhaben": [
    310.0
-  ],
-  "stone island softshell jacke@willhaben": [
-   299.0,
-   369.0,
-   299.0,
-   369.0,
-   299.0,
-   369.0,
-   299.0,
-   369.0
   ],
   "stone island light soft@willhaben": [
    185.0,
@@ -72086,28 +71679,6 @@
   "shirts nike preta branca@olx:pt": [
    10.0
   ],
-  "cal nike tam crian@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
   "nike palace total iii@olx:pt": [
    250.0
   ],
@@ -72485,16 +72056,6 @@
   "stone island supreme spider@olx:kz": [
    204.0
   ],
-  "stone island shado project@willhaben": [
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0,
-   360.0
-  ],
   "stone island ghost piece@willhaben": [
    700.0
   ],
@@ -72503,28 +72064,6 @@
   ],
   "stone island corduroy overshirt@willhaben": [
    250.0
-  ],
-  "stone island shadow project@willhaben": [
-   380.0,
-   450.0,
-   260.0,
-   380.0,
-   360.0,
-   450.0,
-   360.0,
-   340.0,
-   380.0,
-   450.0,
-   260.0,
-   380.0,
-   360.0,
-   450.0,
-   360.0,
-   340.0,
-   380.0,
-   450.0,
-   260.0,
-   380.0
   ],
   "stone island overshirt wolle@willhaben": [
    170.0
@@ -72633,16 +72172,6 @@
   "polo ralph lauren infantil@olx:pt": [
    2.0
   ],
-  "polo ralph lauren tracksuit@olx:pt": [
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
   "polo ralph lauren jeans@olx:ua": [
    8.4
   ],
@@ -72686,28 +72215,6 @@
   "polo ralph lauren harrington@willhaben": [
    87.0
   ],
-  "polo ralph lauren jacke@willhaben": [
-   100.0,
-   90.0,
-   100.0,
-   90.0,
-   88.0,
-   75.0,
-   250.0,
-   100.0,
-   90.0,
-   100.0,
-   90.0,
-   88.0,
-   75.0,
-   250.0,
-   100.0,
-   100.0,
-   90.0,
-   88.0,
-   75.0,
-   250.0
-  ],
   "hanorac fear god essentials@olx:ro": [
    89.8,
    89.8,
@@ -72719,20 +72226,6 @@
   "vand pantaloni essentials fear@olx:ro": [
    80.0,
    80.0
-  ],
-  "fear god essentials ss22@olx:bg": [
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0
   ],
   "jogo psp essentials hannah@olx:pt": [
    4.0
@@ -73078,28 +72571,6 @@
    314.8,
    630.0
   ],
-  "stone island new balance@olx:ua": [
-   346.5,
-   419.8,
-   346.5,
-   301.2,
-   430.5,
-   346.5,
-   235.2,
-   430.5,
-   346.5,
-   419.8,
-   346.5,
-   301.2,
-   430.5,
-   346.5,
-   235.2,
-   430.5,
-   346.5,
-   419.8,
-   346.5,
-   301.2
-  ],
   "stone island herren daunenjacke@willhaben": [
    250.0
   ],
@@ -73408,32 +72879,8 @@
   "cal cargo stone island@olx:pt": [
    220.0
   ],
-  "sweatshirt stone island@olx:pt": [
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0
-  ],
   "camisa mulher ralph lauren@olx:pt": [
    90.0
-  ],
-  "casaco ralph lauren anos@olx:pt": [
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0
   ],
   "casaco ralph lauren branco@olx:pt": [
    90.0
@@ -73441,16 +72888,6 @@
   "polo ralph lauren azul@olx:pt": [
    8.0,
    8.0
-  ],
-  "vendo blus homem marca@olx:pt": [
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0
   ],
   "t-shirt crian ralph lauren@olx:pt": [
    10.0,
@@ -73473,28 +72910,6 @@
   ],
   "blus ralph lauren timo@olx:pt": [
    165.0
-  ],
-  "blus ralph lauren@olx:pt": [
-   99.0,
-   145.0,
-   125.0,
-   99.0,
-   99.0,
-   125.0,
-   99.0,
-   145.0,
-   125.0,
-   99.0,
-   99.0,
-   125.0,
-   99.0,
-   145.0,
-   125.0,
-   99.0,
-   99.0,
-   125.0,
-   99.0,
-   145.0
   ],
   "casaco ralph lauren novo-@olx:pt": [
    100.0
@@ -73526,72 +72941,6 @@
    10.0,
    10.0
   ],
-  "vestido como novo ralph@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
-  "puffer ralph lauren@olx:pt": [
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0,
-   115.0,
-   90.0,
-   115.0,
-   115.0
-  ],
-  "polo ralph lauren@olx:pt": [
-   9.0,
-   9.0,
-   8.0,
-   9.0,
-   9.0,
-   9.0,
-   10.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   9.0,
-   260.0,
-   9.0,
-   9.0,
-   9.0
-  ],
   "casaco ralph lauren@olx:pt": [
    270.0,
    80.0,
@@ -73604,44 +72953,12 @@
    80.0,
    270.0
   ],
-  "vendo casaco ralph lauren@olx:pt": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
   "vestido polo ralph lauren@olx:pt": [
    6.0,
    6.0
   ],
   "blus exclusivo raro polo@olx:pt": [
    185.0
-  ],
-  "vestido utico ralph lauren@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "vestido rosa fuschia ralph@olx:pt": [
    55.0
@@ -73662,16 +72979,6 @@
    100.0,
    100.0,
    100.0
-  ],
-  "polo lacoste muito bom@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "facto treino lacoste@olx:pt": [
    130.0,
@@ -73944,20 +73251,6 @@
    220.0,
    220.0
   ],
-  "riflov bunda ralph lauren@bazos:sk": [
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0
-  ],
   "zimn bunda ralph lauren@bazos:sk": [
    250.0,
    250.0
@@ -74108,20 +73401,6 @@
   ],
   "giacca della ralph lauren@subito": [
    120.0
-  ],
-  "giacca polo ralph lauren@subito": [
-   90.0,
-   95.0,
-   88.0,
-   90.0,
-   95.0,
-   88.0,
-   90.0,
-   95.0,
-   88.0,
-   90.0,
-   95.0,
-   88.0
   ],
   "giacca imbottita nera polo@subito": [
    110.0
@@ -74303,12 +73582,6 @@
   "nike acg skull peak@olx:ua": [
    172.2
   ],
-  "nike sportswear storm-fit windrunner@olx:ua": [
-   142.8,
-   162.8,
-   157.5,
-   157.5
-  ],
   "nike storm-fit windrunner primaloft@olx:ua": [
    174.3,
    128.9,
@@ -74463,16 +73736,6 @@
    8.5,
    76.5
   ],
-  "skijacke columbia titanium@willhaben": [
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0,
-   120.0
-  ],
   "kurze leichte hose von@willhaben": [
    10.0
   ],
@@ -74593,16 +73856,6 @@
    14.0,
    14.0
   ],
-  "nike sportswear down windrunner@olx:ro": [
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
   "trening nike tech fleece@olx:ro": [
    79.8,
    79.8,
@@ -74610,28 +73863,6 @@
    120.0,
    79.8,
    79.8
-  ],
-  "vesta nike sportswear storm-fit@olx:ro": [
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0,
-   74.0
   ],
   "jacheta pentru sport nike@olx:ro": [
    130.0,
@@ -74676,10 +73907,6 @@
   "nike kobe therma-fit pullover@olx:ro": [
    80.0,
    80.0
-  ],
-  "nike-sportswear down-fill windrunner jacket@olx:bg": [
-   89.0,
-   89.0
   ],
   "nike windrunner down mens@olx:bg": [
    125.0,
@@ -74749,19 +73976,6 @@
    5.0,
    5.0
   ],
-  "shirt nike dri fit@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
   "t-shirt nike fit@olx:pt": [
    10.0,
    10.0,
@@ -74820,15 +74034,6 @@
   "vintage polo stone island@olx:ua": [
    28.4
   ],
-  "stone island vintage knitwear@olx:ua": [
-   100.8,
-   100.8,
-   100.8,
-   100.8,
-   100.8,
-   100.8,
-   100.8
-  ],
   "stone island vintage dual@olx:ua": [
    186.6,
    186.6,
@@ -74857,28 +74062,6 @@
   "vintage stone island original@olx:ua": [
    115.5
   ],
-  "stone island@olx:ua": [
-   273.0,
-   1365.0,
-   216.3,
-   294.0,
-   273.0,
-   262.5,
-   262.5,
-   189.0,
-   357.0,
-   273.0,
-   1365.0,
-   341.9,
-   619.5,
-   72.2,
-   108.2,
-   63.0,
-   117.4,
-   294.0,
-   262.5,
-   189.0
-  ],
   "stone island s-xl down@olx:ua": [
    168.0
   ],
@@ -74906,16 +74089,6 @@
   "vintage stone island@olx:kz": [
    144.5
   ],
-  "stone island jacke xxl@willhaben": [
-   525.0,
-   525.0,
-   525.0,
-   525.0,
-   525.0,
-   525.0,
-   525.0,
-   525.0
-  ],
   "stone island david mantel@willhaben": [
    359.0
   ],
@@ -74927,28 +74100,6 @@
   ],
   "stone island david navy@willhaben": [
    420.0
-  ],
-  "stone island jacke@willhaben": [
-   275.0,
-   370.0,
-   399.0,
-   760.0,
-   1200.0,
-   275.0,
-   370.0,
-   399.0,
-   760.0,
-   1200.0,
-   275.0,
-   370.0,
-   399.0,
-   760.0,
-   1200.0,
-   275.0,
-   370.0,
-   399.0,
-   760.0,
-   1200.0
   ],
   "giacca stone island vintage@subito": [
    222.0,
@@ -75233,28 +74384,6 @@
    5.0,
    5.0,
    5.0
-  ],
-  "casaco polo ralph lauren@olx:pt": [
-   85.0,
-   80.0,
-   85.0,
-   85.0,
-   120.0,
-   85.0,
-   80.0,
-   120.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   80.0,
-   80.0,
-   120.0,
-   85.0,
-   80.0,
-   85.0,
-   85.0,
-   120.0
   ],
   "casaco acolchoado polo ralph@olx:pt": [
    75.0,
@@ -75650,20 +74779,6 @@
   "mcm hoodie essentials logo@olx:bg": [
    310.0
   ],
-  "fear god essentials nba@olx:bg": [
-   120.0,
-   120.0,
-   100.0,
-   120.0,
-   120.0,
-   100.0,
-   120.0,
-   120.0,
-   100.0,
-   120.0,
-   120.0,
-   100.0
-  ],
   "adidas trefoil essentials hoodie@olx:pt": [
    10.0
   ],
@@ -75673,27 +74788,11 @@
   "essentials hoodie khaki@olx:pt": [
    100.0
   ],
-  "fear god essentials fleece@olx:ua": [
-   94.5,
-   94.5,
-   94.5,
-   94.5
-  ],
   "essentials zip-hoodie black@olx:ua": [
    46.2
   ],
   "essentials zip-hoodie grey@olx:ua": [
    46.2
-  ],
-  "hoodie fear god essentials@olx:ua": [
-   31.5,
-   31.5,
-   31.5,
-   31.5,
-   31.5,
-   31.5,
-   31.5,
-   31.5
   ],
   "jordan essentials fleece pullover@olx:ua": [
    23.1
@@ -75725,44 +74824,6 @@
   ],
   "essentials hoodie@olx:kz": [
    13.6
-  ],
-  "essentials fear god hoodie@bazos:cz": [
-   70.5,
-   70.5,
-   70.5,
-   70.5,
-   70.5,
-   70.5,
-   70.5,
-   70.5
-  ],
-  "fear god essentials s22@bazos:cz": [
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4,
-   73.4
-  ],
-  "fog fear god essentials@bazos:sk": [
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0
   ],
   "essentials hoodie@bazos:sk": [
    80.0
@@ -76069,28 +75130,6 @@
   "vest rba columbia powder@olx:ro": [
    80.0
   ],
-  "casaco lacoste azul@olx:pt": [
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0,
-   85.0
-  ],
   "sapatilhas originais lacoste@olx:pt": [
    37.0
   ],
@@ -76163,28 +75202,6 @@
    9.0,
    9.0,
    9.0
-  ],
-  "casaco lacoste@olx:pt": [
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   120.0,
-   90.0,
-   90.0,
-   90.0
   ],
   "casaco ski montanha chuva@olx:pt": [
    55.0
@@ -76557,24 +75574,6 @@
   ],
   "nike sports running aerolayer@olx:bg": [
    81.3
-  ],
-  "gyakusou nike undercover japan@olx:ua": [
-   94.5,
-   79.8,
-   79.8,
-   94.5,
-   94.5,
-   79.8,
-   79.8,
-   94.5,
-   94.5,
-   79.8,
-   79.8,
-   94.5,
-   94.5,
-   79.8,
-   79.8,
-   94.5
   ],
   "nike acg cosmic peaks@olx:ua": [
    87.2
@@ -77046,22 +76045,6 @@
   "nike tech fleece track@olx:bg": [
    92.0
   ],
-  "manchester united nike football@olx:pt": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
-  ],
   "vestido nike desporto@olx:pt": [
    7.5,
    7.5,
@@ -77454,28 +76437,6 @@
   "fear god essentials sweatpants@olx:ua": [
    126.0
   ],
-  "fear god essentials fog@olx:ua": [
-   94.5,
-   94.5,
-   125.8,
-   125.8,
-   104.8,
-   157.5,
-   94.5,
-   130.1,
-   123.9,
-   157.5,
-   130.1,
-   125.8,
-   125.8,
-   102.9,
-   136.5,
-   125.8,
-   125.8,
-   102.9,
-   136.5,
-   136.5
-  ],
   "lacoste@olx:bg": [
    5.1
   ],
@@ -77533,16 +76494,6 @@
    79.8,
    79.8,
    79.8
-  ],
-  "supreme lacoste windjacke peach@willhaben": [
-   239.0,
-   239.0,
-   239.0,
-   239.0,
-   239.0,
-   239.0,
-   239.0,
-   239.0
   ],
   "supreme lacoste logo panel@willhaben": [
    90.0
@@ -77668,16 +76619,6 @@
   "pantalone tuta alo nuova@subito": [
    90.0
   ],
-  "ghete adidas fear god@olx:ro": [
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
   "adidas wales bonner@olx:ro": [
    190.0
   ],
@@ -77689,36 +76630,6 @@
   ],
   "pantaloni adidas wales bonner@olx:ro": [
    109.8
-  ],
-  "adidas fear god carbon@olx:bg": [
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0
-  ],
-  "adidas fear god atletics@olx:bg": [
-   87.0,
-   87.0,
-   87.0,
-   87.0,
-   87.0,
-   87.0,
-   87.0,
-   87.0
-  ],
-  "adidas fear god athletics@olx:bg": [
-   105.0,
-   105.0,
-   105.0,
-   105.0,
-   105.0,
-   105.0,
-   105.0,
-   105.0
   ],
   "adidas wales bonner@olx:bg": [
    140.0
@@ -77738,22 +76649,6 @@
    7.5,
    7.5,
    7.5
-  ],
-  "cal fato treino adidas@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   18.0,
-   10.0,
-   18.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "sand lias adidas@olx:pt": [
    3.5
@@ -77812,36 +76707,6 @@
    10.0,
    10.0
   ],
-  "adidas adidas fear god@olx:ua": [
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0
-  ],
-  "adidas athletics suede fear@olx:ua": [
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0
-  ],
-  "adidas athletics los angeles@olx:ua": [
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0,
-   126.0
-  ],
   "adidas superstar wales bonner@olx:ua": [
    136.5
   ],
@@ -77877,84 +76742,6 @@
   ],
   "adidas originals firebird trainingsanzug@willhaben": [
    75.0
-  ],
-  "adidas fear god athletics@bazos:cz": [
-   205.0,
-   184.5,
-   205.0,
-   184.5,
-   205.0,
-   184.5,
-   205.0,
-   184.5,
-   205.0,
-   184.5,
-   205.0,
-   184.5,
-   205.0,
-   184.5,
-   205.0,
-   184.5
-  ],
-  "adidas fear god kos@bazos:sk": [
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0,
-   109.0,
-   95.0
-  ],
-  "adidas fear god los@bazos:sk": [
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0,
-   85.0,
-   119.0,
-   129.0
-  ],
-  "adidas fear god grigio@subito": [
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0
-  ],
-  "adidas fear god athletics@subito": [
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0,
-   100.0
   ],
   "adidas wales bonner@subito": [
    115.0
@@ -78110,31 +76897,11 @@
    420.0,
    230.0
   ],
-  "porta lapis moda puffer@olx:pt": [
-   6.0,
-   6.0,
-   6.0,
-   6.0,
-   6.0,
-   6.0,
-   6.0,
-   6.0
-  ],
   "sapatilhas nike revolution@olx:pt": [
    10.0
   ],
   "nike cactus jack@olx:pt": [
    90.0
-  ],
-  "marca nike modelo court@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "sapatilhas nike tamanho@olx:pt": [
    7.0,
@@ -78310,24 +77077,6 @@
    75.2,
    75.2,
    75.2
-  ],
-  "nike black hooded tracksuit@olx:pt": [
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0,
-   150.0
   ],
   "nike black tracksuit set@olx:pt": [
    100.0,
@@ -78748,17 +77497,6 @@
    80.0,
    80.0
   ],
-  "jacken stone island@willhaben": [
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0,
-   1700.0
-  ],
   "nike acg stare buna@olx:ro": [
    300.0
   ],
@@ -78856,24 +77594,6 @@
   ],
   "cal nike bom estado@olx:pt": [
    0.0
-  ],
-  "t-shirt nike athletic dept@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "apple watch nike@olx:pt": [
    140.0
@@ -79328,26 +78048,6 @@
    419.9,
    419.9
   ],
-  "vintage stone island tela@willhaben": [
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0,
-   900.0
-  ],
   "stone island tela stella@willhaben": [
    1000.0
   ],
@@ -79655,28 +78355,6 @@
    130.0,
    85.0
   ],
-  "saia adolescente ralph lauren@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
-  ],
   "sweat ralph lauren@olx:pt": [
    80.0,
    45.0,
@@ -79855,25 +78533,6 @@
   ],
   "vestido lacoste azul@olx:pt": [
    20.0
-  ],
-  "log tipo publicidade oficial@olx:pt": [
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0,
-   200.0
   ],
   "sapatilhas lacoste@olx:pt": [
    80.0,
@@ -80518,11 +79177,6 @@
   "casaco treino nike@olx:pt": [
    15.0
   ],
-  "casaco nike original 5-6@olx:pt": [
-   10.0,
-   10.0,
-   10.0
-  ],
   "nike bola futebol edi@olx:pt": [
    520.0
   ],
@@ -80609,17 +79263,6 @@
   ],
   "chuteiras nike tamanho@olx:pt": [
    10.0
-  ],
-  "nike dunk low purple@olx:pt": [
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0
   ],
   "nike dunk court purple@olx:pt": [
    110.0
@@ -81220,28 +79863,6 @@
    150.0,
    75.0
   ],
-  "nike sportswear tech fleece@olx:bg": [
-   75.0,
-   85.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   75.0,
-   75.0,
-   75.0,
-   85.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   80.0,
-   75.0,
-   75.0
-  ],
   "nike tech fleece pack@olx:bg": [
    140.0,
    140.0
@@ -81292,28 +79913,6 @@
   "sapatilhas nocta gilde branco@olx:pt": [
    200.0
   ],
-  "nike tech nocta@olx:pt": [
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0,
-   110.0
-  ],
   "nike nocta snakeskin@olx:pt": [
    120.0
   ],
@@ -81346,30 +79945,8 @@
   "nis nike nocta hot@olx:pt": [
    90.0
   ],
-  "nike dunk low light@olx:pt": [
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0,
-   160.0
-  ],
   "nike nocta tamanho@olx:pt": [
    180.0
-  ],
-  "red nike t-shirt@olx:pt": [
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0,
-   4.0
   ],
   "sapatilhas -nike hot step@olx:pt": [
    75.0
@@ -81436,28 +80013,6 @@
   "conjunto nike tech fleece@olx:pt": [
    120.0,
    120.0
-  ],
-  "nike tech fleece@olx:pt": [
-   90.0,
-   90.0,
-   125.0,
-   90.0,
-   125.0,
-   90.0,
-   90.0,
-   125.0,
-   90.0,
-   125.0,
-   90.0,
-   90.0,
-   125.0,
-   90.0,
-   125.0,
-   90.0,
-   90.0,
-   125.0,
-   90.0,
-   125.0
   ],
   "nike tech preto@olx:pt": [
    110.0
@@ -81566,28 +80121,6 @@
    81.3,
    81.3,
    81.3
-  ],
-  "nike sportswear tech fleece@olx:ua": [
-   150.1,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   150.1,
-   84.0,
-   84.0,
-   84.0,
-   72.5,
-   72.5,
-   72.5,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   84.0,
-   72.5,
-   72.5
   ],
   "nike tech fleas@olx:ua": [
    10.5
@@ -81772,10 +80305,6 @@
   "nike nocta canada world@bazos:cz": [
    93.7,
    73.2
-  ],
-  "tepl nike tech fleece@bazos:cz": [
-   73.8,
-   73.8
   ],
   "nike nocta tepl@bazos:sk": [
    75.0
@@ -81968,10 +80497,6 @@
   "nike nsw club fleece@olx:ua": [
    17.9
   ],
-  "nike sportswear club fleece@olx:ua": [
-   10.5,
-   11.7
-  ],
   "nike club woven pants@olx:ua": [
    24.2
   ],
@@ -81983,9 +80508,6 @@
   ],
   "nike nba miami heat@olx:ua": [
    11.6
-  ],
-  "maglietta t-shirt nike verde@subito": [
-   9.0
   ],
   "pantaloni tuta nike neri@subito": [
    7.0
@@ -82029,11 +80551,6 @@
   ],
   "stone island trinkflasche heat@willhaben": [
    110.0
-  ],
-  "stone island saia doppia@willhaben": [
-   360.0,
-   360.0,
-   360.0
   ],
   "stone island supreme reflective@willhaben": [
    500.0
@@ -82080,28 +80597,6 @@
   "jeans blu stone island@subito": [
    140.0
   ],
-  "stone island@subito": [
-   399.0,
-   1400.0,
-   250.0,
-   300.0,
-   300.0,
-   299.0,
-   2600.0,
-   350.0,
-   150.0,
-   399.0,
-   1400.0,
-   250.0,
-   300.0,
-   300.0,
-   299.0,
-   2600.0,
-   350.0,
-   150.0,
-   399.0,
-   1400.0
-  ],
   "sweat stone island preta@olx:pt": [
    25.0
   ],
@@ -82115,28 +80610,6 @@
    130.0,
    130.0,
    130.0
-  ],
-  "sweat stone island@olx:pt": [
-   80.0,
-   100.0,
-   100.0,
-   100.0,
-   80.0,
-   100.0,
-   80.0,
-   100.0,
-   80.0,
-   100.0,
-   100.0,
-   100.0,
-   80.0,
-   100.0,
-   100.0,
-   100.0,
-   80.0,
-   100.0,
-   80.0,
-   100.0
   ],
   "sweat hoddie stone island@olx:pt": [
    150.0,
@@ -82168,10 +80641,6 @@
   ],
   "stone island bull denim@olx:ua": [
    91.8
-  ],
-  "stone island ghost piece@olx:ua": [
-   463.1,
-   463.1
   ],
   "stone island ripstop@olx:ua": [
    85.1
@@ -82223,28 +80692,6 @@
    300.0,
    300.0,
    300.0
-  ],
-  "giacca stone island@subito": [
-   220.0,
-   490.0,
-   320.0,
-   399.0,
-   799.0,
-   320.0,
-   180.0,
-   220.0,
-   180.0,
-   220.0,
-   490.0,
-   320.0,
-   399.0,
-   799.0,
-   320.0,
-   180.0,
-   220.0,
-   180.0,
-   220.0,
-   490.0
   ],
   "giacca overshirt stone island@subito": [
    150.0,
@@ -82432,38 +80879,6 @@
    10.0,
    10.0
   ],
-  "camisola ralph lauren@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   6.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   6.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   6.0,
-   10.0,
-   10.0
-  ],
-  "pijama ralph lauren@olx:pt": [
-   85.0,
-   85.0,
-   85.0
-  ],
-  "vestido ralph lauren 12m@olx:pt": [
-   10.0,
-   10.0,
-   10.0
-  ],
   "ralph lauren@olx:ua": [
    157.5,
    153.3,
@@ -82542,28 +80957,6 @@
    26.2,
    37.6,
    37.8
-  ],
-  "polo ralph lauren@olx:ua": [
-   75.0,
-   13.2,
-   42.0,
-   15.8,
-   98.7,
-   81.9,
-   33.6,
-   25.2,
-   77.7,
-   15.8,
-   21.0,
-   5.4,
-   115.5,
-   86.1,
-   7.4,
-   15.8,
-   27.3,
-   27.3,
-   111.1,
-   14.7
   ],
   "polo ralph lauren zip@olx:ua": [
    16.8,
@@ -82679,28 +81072,6 @@
    130.0,
    130.0,
    130.0
-  ],
-  "vendo bolsa lacoste@olx:pt": [
-   75.0,
-   75.0,
-   75.0,
-   135.0,
-   135.0,
-   75.0,
-   75.0,
-   75.0,
-   135.0,
-   135.0,
-   75.0,
-   75.0,
-   75.0,
-   135.0,
-   135.0,
-   75.0,
-   75.0,
-   75.0,
-   135.0,
-   135.0
   ],
   "fita lacoste nova@olx:pt": [
    5.0,
@@ -82844,50 +81215,6 @@
    103.8,
    103.8
   ],
-  "aloyoga airbrush high-waist heart@olx:ua": [
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   96.6,
-   94.5,
-   96.6,
-   94.5,
-   96.6,
-   94.5
-  ],
-  "alo yoga high-waist airlift@olx:ua": [
-   98.7,
-   73.5,
-   98.7,
-   73.5,
-   98.7,
-   98.7,
-   73.5,
-   98.7,
-   73.5,
-   98.7,
-   98.7,
-   73.5,
-   98.7,
-   73.5,
-   98.7,
-   98.7,
-   73.5,
-   98.7,
-   73.5,
-   98.7
-  ],
   "alo yoga stretch high@olx:ua": [
    20.0
   ],
@@ -82972,14 +81299,6 @@
    100.0,
    100.0
   ],
-  "adidas adistar byd lightstrike@olx:pt": [
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0,
-   75.0
-  ],
   "adidas adizero boston sapatilhas@olx:pt": [
    110.0
   ],
@@ -83013,48 +81332,11 @@
   "novas adizero evo atr@olx:pt": [
    80.0
   ],
-  "adidas adizero evo@olx:pt": [
-   90.0,
-   85.0,
-   90.0,
-   85.0,
-   95.0,
-   90.0,
-   85.0,
-   90.0,
-   85.0,
-   95.0,
-   90.0,
-   85.0,
-   90.0,
-   85.0,
-   95.0,
-   90.0,
-   85.0,
-   90.0,
-   85.0,
-   95.0
-  ],
   "sapatilhas adidas para corrida@olx:pt": [
    80.0
   ],
   "sapatilhas adidas adizero adios@olx:pt": [
    120.0
-  ],
-  "sapatilhas corrida adidas adizero@olx:pt": [
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0,
-   180.0
   ],
   "adidas adizero boston@olx:pt": [
    75.0,
@@ -83097,21 +81379,6 @@
    80.0,
    5.0,
    80.0
-  ],
-  "sapatilhas adidas crian bom@olx:pt": [
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0,
-   10.0
   ],
   "adidas adizeroaruku jq2405 us9@olx:ua": [
    69.3
@@ -83252,28 +81519,6 @@
   ],
   "adidas adizero club@olx:kz": [
    10.2
-  ],
-  "adidas@olx:kz": [
-   85.0,
-   85.0,
-   8.5,
-   5.9,
-   8.5,
-   204.0,
-   85.0,
-   85.0,
-   8.5,
-   5.9,
-   8.5,
-   204.0,
-   85.0,
-   85.0,
-   8.5,
-   5.9,
-   8.5,
-   204.0,
-   85.0,
-   85.0
   ],
   "adidas f50 adizero@bazos:cz": [
    204.6
@@ -83600,48 +81845,6 @@
   "nike dunk low novos@olx:pt": [
    100.0
   ],
-  "nike tech fleece kalhoty@bazos:cz": [
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4
-  ],
-  "nike tech fleece komplety@bazos:cz": [
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4,
-   98.4
-  ],
   "bunda nike vel xxl@bazos:cz": [
    102.5
   ],
@@ -83715,39 +81918,2153 @@
    110.0,
    110.0,
    110.0
+  ],
+  "nike zoomx vaporfly next@olx:ua": [
+   109.2
+  ],
+  "gyakusou nike undercover japan@olx:ua": [
+   94.5,
+   79.8,
+   79.8,
+   94.5,
+   94.5,
+   79.8,
+   79.8,
+   94.5,
+   94.5,
+   79.8,
+   79.8,
+   94.5,
+   94.5,
+   79.8,
+   79.8,
+   94.5,
+   94.5,
+   79.8
+  ],
+  "nikelab nsw gyakusou gaiter@olx:ua": [
+   73.5
+  ],
+  "nike zoom pegasus gyakusou@subito": [
+   90.0
+  ],
+  "porta lapis moda puffer@olx:pt": [
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0,
+   6.0
+  ],
+  "nike dunk low pro@bazos:sk": [
+   200.0
+  ],
+  "pantaloncini gym nike pro@subito": [
+   200.0
+  ],
+  "camisolas rmicas cnicas columbia@olx:pt": [
+   100.0
+  ],
+  "columbia omni-wick@olx:ua": [
+   6.3,
+   10.5,
+   7.4
+  ],
+  "columbia pfg@olx:ua": [
+   10.3
+  ],
+  "red nike t-shirt@olx:pt": [
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0
+  ],
+  "nike black cotton hybrid@olx:pt": [
+   110.0
+  ],
+  "nike mind black chrome@olx:pt": [
+   140.0
+  ],
+  "sapatilha bota nike dunk@olx:pt": [
+   100.0
+  ],
+  "original nike air trainer@olx:pt": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "cal nike tam crian@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "nike p-6000 metallic silver@olx:pt": [
+   75.0
+  ],
+  "nike tech nocta@olx:pt": [
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0,
+   110.0
+  ],
+  "nike blazer low off-white@olx:pt": [
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0,
+   140.0
+  ],
+  "t-shirt nike athletic dept@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "dunk low nike off-white@olx:pt": [
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0,
+   149.0
+  ],
+  "nike dunk low light@olx:pt": [
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0
+  ],
+  "marca nike modelo court@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "nike air max joga@olx:pt": [
+   169.0
+  ],
+  "nike dunk low pro@olx:pt": [
+   160.0
+  ],
+  "nike dunk low purple@olx:pt": [
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0,
+   160.0
+  ],
+  "nike silver tag@olx:ua": [
+   11.6
+  ],
+  "nike vintage 90s silver@olx:ua": [
+   6.9
+  ],
+  "balltrikot fantrikot heimtrikot vereinstrikot@willhaben": [
+   140.0
+  ],
+  "nike dunk low ebay@willhaben": [
+   200.0
+  ],
+  "vesta nike sportswear storm-fit@olx:ro": [
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0,
+   74.0
+  ],
+  "nike sportswear down windrunner@olx:ro": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "tricouri nike dri-fit 128-137@olx:ro": [
+   12.0
+  ],
+  "nike dri fit tank@olx:ro": [
+   11.0
+  ],
+  "top sport nike@olx:ro": [
+   5.0
+  ],
+  "nike-sportswear down-fill windrunner jacket@olx:bg": [
+   89.0,
+   89.0,
+   89.0
+  ],
+  "nike sportswear tech fleece@olx:bg": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   75.0,
+   75.0,
+   75.0,
+   85.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   75.0,
+   75.0,
+   75.0,
+   85.0,
+   80.0,
+   80.0
+  ],
+  "t-shirt nike dark blue@olx:pt": [
+   7.0
+  ],
+  "t-shirt nike sportswear preta@olx:pt": [
+   8.0
+  ],
+  "manchester united nike football@olx:pt": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "shirt nike dri fit@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "t-shirt nike dri-fit para@olx:pt": [
+   7.0
+  ],
+  "t-shirt nike dri-fit tamanho@olx:pt": [
+   7.0
+  ],
+  "nike sportswear essential crop@olx:ua": [
+   9.0
+  ],
+  "nike sportswear air max@olx:ua": [
+   9.5
+  ],
+  "nike sportswear tech fleece@olx:ua": [
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   150.1,
+   84.0,
+   84.0,
+   84.0,
+   72.5,
+   72.5,
+   72.5,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   72.5,
+   72.5,
+   72.5
+  ],
+  "nike sportswear storm-fit windrunner@olx:ua": [
+   142.8,
+   162.8,
+   157.5,
+   157.5,
+   168.0
+  ],
+  "nike sportswear modern hoodie@olx:ua": [
+   14.7
+  ],
+  "nike sportswear black faux@olx:ua": [
+   70.4,
+   70.4,
+   70.4,
+   70.4,
+   70.4,
+   70.4,
+   70.4
+  ],
+  "nike zip nsw fleece@olx:ua": [
+   12.6
+  ],
+  "nike sportswear rally jogger@olx:ua": [
+   44.1
+  ],
+  "nike sportswear modern pullover@olx:ua": [
+   44.1
+  ],
+  "nike sportswear club fleece@olx:ua": [
+   10.5,
+   11.7,
+   10.5,
+   11.7
+  ],
+  "nike tech fleece kalhoty@bazos:cz": [
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4
+  ],
+  "nike tech fleece komplety@bazos:cz": [
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4,
+   98.4
+  ],
+  "tepl nike tech fleece@bazos:cz": [
+   73.8,
+   73.8,
+   73.8
+  ],
+  "msk sportovn top nike@bazos:cz": [
+   14.3
+  ],
+  "t-shirt nike uomo@subito": [
+   10.0
+  ],
+  "maglietta t-shirt nike verde@subito": [
+   9.0,
+   9.0
+  ],
+  "pantaloncino nike@subito": [
+   10.0
+  ],
+  "pantaloni sportivi nike dri@subito": [
+   10.0
+  ],
+  "pantaloni running nike dri-fit@subito": [
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0,
+   12.0
+  ],
+  "pantaloni nike dri-fit neri@subito": [
+   12.0
+  ],
+  "stone island cotton stretch@olx:ua": [
+   92.4,
+   92.4,
+   92.4
+  ],
+  "stone island ghost@olx:ua": [
+   78.4,
+   93.7
+  ],
+  "stone island ghost piece@olx:ua": [
+   463.1,
+   463.1,
+   340.2,
+   275.1,
+   220.5,
+   294.0,
+   340.6,
+   343.4,
+   609.0,
+   294.0,
+   304.5,
+   463.1,
+   463.1,
+   630.0
+  ],
+  "stone island new balance@olx:ua": [
+   346.5,
+   301.2,
+   430.5,
+   346.5,
+   235.2,
+   430.5,
+   346.5,
+   419.8,
+   346.5,
+   301.2,
+   430.5,
+   346.5,
+   235.2,
+   430.5,
+   346.5,
+   419.8,
+   346.5,
+   301.2,
+   430.5,
+   346.5
+  ],
+  "stone island garment dyed@olx:ua": [
+   945.0
+  ],
+  "legit stone island crincle@olx:ua": [
+   136.5
+  ],
+  "stone island@olx:ua": [
+   1365.0,
+   216.3,
+   294.0,
+   273.0,
+   262.5,
+   262.5,
+   189.0,
+   357.0,
+   273.0,
+   1365.0,
+   341.9,
+   619.5,
+   72.2,
+   108.2,
+   63.0,
+   117.4,
+   294.0,
+   262.5,
+   189.0,
+   357.0
+  ],
+  "stone island@subito": [
+   1400.0,
+   250.0,
+   300.0,
+   300.0,
+   299.0,
+   2600.0,
+   350.0,
+   150.0,
+   399.0,
+   1400.0,
+   250.0,
+   300.0,
+   300.0,
+   299.0,
+   2600.0,
+   350.0,
+   150.0,
+   399.0,
+   1400.0,
+   250.0
+  ],
+  "giacca stone island ghostpiece@subito": [
+   520.0
+  ],
+  "stone island piumino taglia@subito": [
+   359.0
+  ],
+  "giacca stone island@subito": [
+   490.0,
+   320.0,
+   399.0,
+   799.0,
+   320.0,
+   180.0,
+   220.0,
+   180.0,
+   220.0,
+   490.0,
+   320.0,
+   399.0,
+   799.0,
+   320.0,
+   180.0,
+   220.0,
+   180.0,
+   220.0,
+   490.0,
+   320.0
+  ],
+  "stone island gilet@subito": [
+   350.0
+  ],
+  "piumino stone island@subito": [
+   400.0
+  ],
+  "giacca piumino stone island@subito": [
+   370.0
+  ],
+  "stone island jacket@subito": [
+   300.0
+  ],
+  "sweatshirt stone island@olx:pt": [
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0
+  ],
+  "hoodies stone island@olx:pt": [
+   100.0
+  ],
+  "sweat stone island@olx:pt": [
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   100.0,
+   100.0,
+   80.0,
+   100.0,
+   100.0,
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   80.0,
+   100.0,
+   100.0
+  ],
+  "stone island vintage knitwear@olx:ua": [
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8,
+   100.8
+  ],
+  "polo ralph lauren nike@olx:ua": [
+   2.9
+  ],
+  "stone island knit sweater@olx:ua": [
+   81.9
+  ],
+  "stone island pullover polo@olx:ua": [
+   315.0
+  ],
+  "vendo casaco ralph lauren@olx:pt": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "saia adolescente ralph lauren@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "vestido utico ralph lauren@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "casaco ralph lauren anos@olx:pt": [
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "armacao culos ralph lauren@olx:pt": [
+   75.0
+  ],
+  "pijama ralph lauren@olx:pt": [
+   85.0,
+   85.0,
+   85.0,
+   85.0
+  ],
+  "puffer ralph lauren@olx:pt": [
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0,
+   90.0,
+   115.0,
+   115.0,
+   115.0
+  ],
+  "blus ralph lauren@olx:pt": [
+   125.0,
+   99.0,
+   99.0,
+   125.0,
+   99.0,
+   145.0,
+   125.0,
+   99.0,
+   99.0,
+   125.0,
+   99.0,
+   145.0,
+   125.0,
+   99.0,
+   99.0,
+   125.0,
+   99.0,
+   145.0,
+   125.0,
+   99.0
+  ],
+  "camisola ralph lauren@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   6.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   6.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   6.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "vestido como novo ralph@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "casaco polo ralph lauren@olx:pt": [
+   85.0,
+   85.0,
+   120.0,
+   85.0,
+   80.0,
+   120.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   80.0,
+   80.0,
+   120.0,
+   85.0,
+   80.0,
+   85.0,
+   85.0,
+   120.0,
+   85.0,
+   80.0
+  ],
+  "vendo blus homem marca@olx:pt": [
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0
+  ],
+  "vestido ralph lauren 12m@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "bolsa ralph lauren@olx:pt": [
+   10.0
+  ],
+  "polo ralph lauren tracksuit@olx:pt": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "polo ralph lauren@olx:pt": [
+   9.0,
+   8.0,
+   9.0,
+   9.0,
+   9.0,
+   10.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0,
+   260.0,
+   9.0,
+   9.0,
+   9.0,
+   9.0
+  ],
+  "lonsdale fred perry polo@olx:ua": [
+   13.4
+  ],
+  "polo ralph lauren harrington@olx:ua": [
+   139.7
+  ],
+  "polo ralph lauren windbreaker@olx:ua": [
+   109.2
+  ],
+  "detroit ralph lauren style@olx:ua": [
+   30.9
+  ],
+  "harrington polo ralph lauren@olx:ua": [
+   73.5,
+   73.5
+  ],
+  "brady polo ralph lauren@olx:ua": [
+   9.0
+  ],
+  "polo ralph lauren rugby@olx:ua": [
+   12.6
+  ],
+  "polo ralph lauren@olx:ua": [
+   42.0,
+   15.8,
+   98.7,
+   81.9,
+   33.6,
+   25.2,
+   77.7,
+   15.8,
+   21.0,
+   5.4,
+   115.5,
+   86.1,
+   7.4,
+   15.8,
+   27.3,
+   27.3,
+   111.1,
+   14.7,
+   252.0,
+   4.2
+  ],
+  "polo ralph lauren stadium@olx:ua": [
+   294.0
+  ],
+  "sale rugby ralph lauren@olx:ua": [
+   9.0
+  ],
+  "ralph lauren rugby w30l32@olx:ua": [
+   8.4
+  ],
+  "ralph lauren rugby@olx:ua": [
+   6.3
+  ],
+  "riflov bunda ralph lauren@bazos:sk": [
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0
+  ],
+  "giacca bomber ralph lauren@subito": [
+   160.0
+  ],
+  "polo ralph lauren harrington@subito": [
+   80.0,
+   80.0,
+   80.0
+  ],
+  "giacca polo ralph lauren@subito": [
+   90.0,
+   95.0,
+   88.0,
+   90.0,
+   95.0,
+   88.0,
+   90.0,
+   95.0,
+   88.0,
+   90.0,
+   95.0,
+   88.0,
+   90.0,
+   95.0
+  ],
+  "giubbotto harrington polo ralph@subito": [
+   100.0
+  ],
+  "giacca harrington polo ralph@subito": [
+   80.0,
+   98.0
+  ],
+  "giubbotto bomber harrington polo@subito": [
+   0.0
+  ],
+  "giacca ralph lauren reversibile@subito": [
+   82.0
+  ],
+  "giacca ralph lauren harrington@subito": [
+   85.0
+  ],
+  "harrington jacket ralph lauren@subito": [
+   100.0
+  ],
+  "ralph lauren harrington jacket@subito": [
+   100.0
+  ],
+  "uomo armani ralph lauren@subito": [
+   220.0
+  ],
+  "polo maniche lunghe ralph@subito": [
+   100.0
+  ],
+  "rare ralph lauren rugby@subito": [
+   108.0
+  ],
+  "polo vintage fred perry@subito": [
+   100.0
+  ],
+  "polo ralph lauren@subito": [
+   77.0
+  ],
+  "polo ralph lauren rugby@subito": [
+   139.0
+  ],
+  "ghete adidas fear god@olx:ro": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "adidas fear god carbon@olx:bg": [
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0,
+   80.0
+  ],
+  "adidas fear god atletics@olx:bg": [
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0,
+   87.0
+  ],
+  "adidas fear god athletics@olx:bg": [
+   105.0,
+   105.0,
+   105.0,
+   105.0,
+   105.0,
+   105.0,
+   105.0,
+   105.0,
+   105.0
+  ],
+  "fato treino essentials tamanho@olx:pt": [
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0,
+   124.0
+  ],
+  "adidas adidas fear god@olx:ua": [
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0,
+   84.0
+  ],
+  "adidas athletics suede fear@olx:ua": [
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0
+  ],
+  "adidas athletics los angeles@olx:ua": [
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0,
+   126.0
+  ],
+  "adidas fear god athletics@bazos:cz": [
+   205.0,
+   184.5,
+   205.0,
+   184.5,
+   205.0,
+   184.5,
+   205.0,
+   184.5,
+   205.0,
+   184.5,
+   205.0,
+   184.5,
+   205.0,
+   184.5,
+   205.0,
+   184.5,
+   205.0,
+   184.5
+  ],
+  "adidas fear god kos@bazos:sk": [
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0,
+   109.0,
+   95.0
+  ],
+  "adidas fear god los@bazos:sk": [
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0,
+   85.0,
+   119.0,
+   129.0
+  ],
+  "adidas fear god grigio@subito": [
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0
+  ],
+  "adidas fear god athletics@subito": [
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0
+  ],
+  "pantaloni essentials fear god@olx:ro": [
+   14.0
+  ],
+  "essentials fear god tracksuit@olx:bg": [
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0
+  ],
+  "fear god essentials ss22@olx:bg": [
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0
+  ],
+  "fear god essentials nba@olx:bg": [
+   120.0,
+   120.0,
+   100.0,
+   120.0,
+   120.0,
+   100.0,
+   120.0,
+   120.0,
+   100.0,
+   120.0,
+   120.0,
+   100.0,
+   120.0
+  ],
+  "fear god essentials fleece@olx:ua": [
+   94.5,
+   94.5,
+   94.5,
+   94.5,
+   94.5
+  ],
+  "fear god essentials fog@olx:ua": [
+   125.8,
+   125.8,
+   104.8,
+   157.5,
+   94.5,
+   130.1,
+   123.9,
+   157.5,
+   130.1,
+   125.8,
+   125.8,
+   102.9,
+   136.5,
+   125.8,
+   125.8,
+   102.9,
+   136.5,
+   136.5,
+   130.1,
+   123.9
+  ],
+  "hoodie fear god essentials@olx:ua": [
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5,
+   31.5
+  ],
+  "essentials fear god hoodie@bazos:cz": [
+   70.5,
+   70.5,
+   70.5,
+   70.5,
+   70.5,
+   70.5,
+   70.5,
+   70.5,
+   70.5
+  ],
+  "fear god essentials s22@bazos:cz": [
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4,
+   73.4
+  ],
+  "fog fear god essentials@bazos:sk": [
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0
+  ],
+  "completo essentials fear god@subito": [
+   140.0
+  ],
+  "log tipo publicidade oficial@olx:pt": [
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0,
+   200.0
+  ],
+  "vendo bolsa lacoste@olx:pt": [
+   75.0,
+   75.0,
+   135.0,
+   135.0,
+   75.0,
+   75.0,
+   75.0,
+   135.0,
+   135.0,
+   75.0,
+   75.0,
+   75.0,
+   135.0,
+   135.0,
+   75.0,
+   75.0,
+   75.0,
+   135.0,
+   135.0,
+   75.0
+  ],
+  "polo lacoste muito bom@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "casaco lacoste azul@olx:pt": [
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0,
+   85.0
+  ],
+  "casado inverno lacoste@olx:pt": [
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0,
+   125.0
+  ],
+  "casaco lacoste@olx:pt": [
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   120.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "alo yoga@olx:bg": [
+   500.0
+  ],
+  "alo yoga warrior@olx:ua": [
+   105.0
+  ],
+  "aloyoga airbrush high-waist heart@olx:ua": [
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6,
+   94.5,
+   96.6
+  ],
+  "alo yoga high-waist airlift@olx:ua": [
+   73.5,
+   98.7,
+   73.5,
+   98.7,
+   98.7,
+   73.5,
+   98.7,
+   73.5,
+   98.7,
+   98.7,
+   73.5,
+   98.7,
+   73.5,
+   98.7,
+   98.7,
+   73.5,
+   98.7,
+   73.5,
+   98.7,
+   98.7
+  ],
+  "jacheta trening adidas ajax@olx:ro": [
+   5.0
+  ],
+  "adidas aeroready costum sport@olx:ro": [
+   37.0
+  ],
+  "bluza adidas fotbal algeria@olx:ro": [
+   10.0
+  ],
+  "jambiere adidas aeroready 40-42@olx:ro": [
+   5.8
+  ],
+  "tricou adidas aeroready roz@olx:ro": [
+   10.0
+  ],
+  "manchester united 2024-25 adidas@olx:ro": [
+   16.0
+  ],
+  "bluz trening adidas germania@olx:ro": [
+   30.0
+  ],
+  "tricou sport adidas alb@olx:ro": [
+   10.0
+  ],
+  "adidas aeroready@olx:bg": [
+   5.1
+  ],
+  "adidas performance@olx:bg": [
+   7.5
+  ],
+  "adidas adistar byd lightstrike@olx:pt": [
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0,
+   75.0
+  ],
+  "adidas adios pro@olx:pt": [
+   115.0
+  ],
+  "raquete padel adidas@olx:pt": [
+   80.0
+  ],
+  "sapatilhas corrida adidas adizero@olx:pt": [
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0,
+   180.0
+  ],
+  "adidas original@olx:pt": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "cal fato treino adidas@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   18.0,
+   10.0,
+   18.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "sapatilhas adidas crian bom@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "cal adidas 13-14y@olx:pt": [
+   10.0
+  ],
+  "t-shirt adidas aeroready@olx:pt": [
+   8.0
+  ],
+  "adidas adizero evo@olx:pt": [
+   85.0,
+   90.0,
+   85.0,
+   95.0,
+   90.0,
+   85.0,
+   90.0,
+   85.0,
+   95.0,
+   90.0,
+   85.0,
+   90.0,
+   85.0,
+   95.0,
+   90.0,
+   85.0,
+   90.0,
+   85.0,
+   95.0,
+   90.0
+  ],
+  "adidas sereno aeroready original@olx:ua": [
+   111.3
+  ],
+  "adidas terrex primegreen aeroready@olx:ua": [
+   33.6
+  ],
+  "adidas aeroready primegreen@olx:ua": [
+   10.5
+  ],
+  "adidas estro aeroready@olx:ua": [
+   10.5
+  ],
+  "adidas performance full-zip track@olx:ua": [
+   34.9
+  ],
+  "adidas aeroready sereno@olx:ua": [
+   8.4
+  ],
+  "adidas tiro@olx:ua": [
+   7.4
+  ],
+  "adidas performance train essentials@olx:ua": [
+   8.4
+  ],
+  "celtic adidas@olx:ua": [
+   6.3,
+   10.5
+  ],
+  "adidas aeroready@olx:ua": [
+   6.1,
+   10.5,
+   2.0,
+   10.5,
+   10.5
+  ],
+  "adidas 14y@olx:ua": [
+   11.6
+  ],
+  "adidas training essentials maternity@olx:ua": [
+   10.5
+  ],
+  "adidas 11-12@olx:ua": [
+   9.5
+  ],
+  "adidas predator 15-16@olx:ua": [
+   7.4
+  ],
+  "adidas bayern munich aeroready@olx:ua": [
+   8.4
+  ],
+  "adidas predator@olx:kz": [
+   5.4
+  ],
+  "adidas techfit@olx:kz": [
+   3.4,
+   3.4,
+   3.4,
+   3.4,
+   3.4,
+   3.4,
+   3.4,
+   3.4,
+   3.4
+  ],
+  "adidas@olx:kz": [
+   5.9,
+   8.5,
+   204.0,
+   85.0,
+   85.0,
+   8.5,
+   5.9,
+   8.5,
+   204.0,
+   85.0,
+   85.0,
+   8.5,
+   5.9,
+   8.5,
+   204.0,
+   85.0,
+   85.0,
+   8.5,
+   5.9,
+   8.5
+  ],
+  "adidas aeroready@olx:kz": [
+   6.8
+  ],
+  "funk tri adidas aeroready@bazos:cz": [
+   4.9
+  ],
+  "nsk sportovn kra asy@bazos:cz": [
+   2.1
+  ],
+  "kalhoty adidas entrada tmav@bazos:cz": [
+   9.0
+  ],
+  "sportovn kra asy ortky@bazos:cz": [
+   10.2
+  ],
+  "sportovn mikina adidas aeroready@bazos:cz": [
+   6.2
+  ],
+  "sportovn kra asy adidas@bazos:cz": [
+   4.1
+  ],
+  "sportovn tri adidas aeroready@bazos:cz": [
+   6.6,
+   6.2
+  ],
+  "adidas aeroready modr tri@bazos:sk": [
+   10.0
+  ],
+  "adidas aeroready running primegreen@bazos:sk": [
+   10.0
+  ],
+  "pantaloncino adidas originale@subito": [
+   2.0
+  ],
+  "tshirt adidas originale@subito": [
+   6.0
+  ],
+  "maglia adidas germania jersey@subito": [
+   8.0
+  ],
+  "felpa sportiva adidas aeroready@subito": [
+   10.0
+  ],
+  "giacca felpa sportiva adidas@subito": [
+   8.0
+  ],
+  "t-shirt sportiva uomo adidas@subito": [
+   10.0
+  ],
+  "vand sort pantalon scurt@olx:ro": [
+   13.0
+  ],
+  "pantaloni sport adidas climacool@olx:ro": [
+   14.0
+  ],
+  "t-shirt adidas climalite@olx:pt": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "top desportivo preto adidas@olx:pt": [
+   4.0
+  ],
+  "tshirt adidas climacool@olx:pt": [
+   10.0
+  ],
+  "camisola adidas sele cia@olx:pt": [
+   89.0,
+   89.0,
+   89.0
+  ],
+  "adidas vintage star champion@olx:ua": [
+   100.8
+  ],
+  "liverpool adidas home shirt@olx:ua": [
+   189.0
+  ],
+  "t-shirt tecnica adidas uomo@subito": [
+   10.0
+  ],
+  "pantaloni adidas neri juventus@subito": [
+   10.0
+  ],
+  "under armour slip speed@olx:ua": [
+   105.0
+  ],
+  "under armour iso-chill s-m@olx:ua": [
+   7.8
+  ],
+  "casaco nike original 5-6@olx:pt": [
+   10.0,
+   10.0,
+   10.0,
+   10.0
+  ],
+  "nike tech fleece@olx:pt": [
+   90.0,
+   125.0,
+   90.0,
+   125.0,
+   90.0,
+   90.0,
+   125.0,
+   90.0,
+   125.0,
+   90.0,
+   90.0,
+   125.0,
+   90.0,
+   125.0,
+   90.0,
+   90.0,
+   125.0,
+   90.0,
+   125.0,
+   90.0
+  ],
+  "nike black hooded tracksuit@olx:pt": [
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0,
+   150.0
+  ],
+  "casaco nike preto@olx:pt": [
+   9.0
+  ],
+  "supreme nike varsity jacket@olx:pt": [
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0,
+   750.0
+  ],
+  "casaco nike sportswear club@olx:pt": [
+   140.0
+  ],
+  "nike fato treino novo@olx:pt": [
+   140.0,
+   140.0
+  ],
+  "nike casaco@olx:ua": [
+   6.3
+  ],
+  "stone island daunenjacke large@willhaben": [
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0,
+   220.0
+  ],
+  "stone island regenjacke@willhaben": [
+   120.0
+  ],
+  "stone island sweatjacke@willhaben": [
+   199.0
+  ],
+  "stone island saia doppia@willhaben": [
+   360.0,
+   360.0,
+   360.0,
+   360.0
+  ],
+  "stone island shado project@willhaben": [
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0,
+   360.0
+  ],
+  "stone island jacke neuwertig@willhaben": [
+   300.0
+  ],
+  "stone island jacke xxl@willhaben": [
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0,
+   525.0
+  ],
+  "stone island puffer@willhaben": [
+   132.0
+  ],
+  "jacken stone island@willhaben": [
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0,
+   1700.0
+  ],
+  "stone island winterjacke@willhaben": [
+   550.0,
+   375.0,
+   370.0
+  ],
+  "stone island daunenjacke@willhaben": [
+   395.0,
+   395.0,
+   395.0
+  ],
+  "stone island softshell jacke@willhaben": [
+   299.0,
+   369.0,
+   299.0,
+   369.0,
+   299.0,
+   369.0,
+   299.0,
+   369.0,
+   299.0
+  ],
+  "stone island jacke@willhaben": [
+   760.0,
+   1200.0,
+   275.0,
+   370.0,
+   399.0,
+   760.0,
+   1200.0,
+   275.0,
+   370.0,
+   399.0,
+   760.0,
+   1200.0,
+   275.0,
+   370.0,
+   399.0,
+   760.0,
+   1200.0,
+   275.0,
+   370.0,
+   399.0
+  ],
+  "vintage stone island tela@willhaben": [
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0,
+   900.0
+  ],
+  "stone island nne jacke@willhaben": [
+   190.0
+  ],
+  "stone island shadow project@willhaben": [
+   260.0,
+   380.0,
+   360.0,
+   450.0,
+   360.0,
+   340.0,
+   380.0,
+   450.0,
+   260.0,
+   380.0,
+   360.0,
+   450.0,
+   360.0,
+   340.0,
+   380.0,
+   450.0,
+   260.0,
+   380.0,
+   360.0,
+   450.0
+  ],
+  "ralph lauren wintersport daunenjacke@willhaben": [
+   75.0,
+   75.0
+  ],
+  "ralph lauren herren daunenjacke@willhaben": [
+   280.0
+  ],
+  "ralph lauren puffer@willhaben": [
+   110.0
+  ],
+  "polo ralph lauren double@willhaben": [
+   90.0
+  ],
+  "polo ralph lauren jacke@willhaben": [
+   90.0,
+   100.0,
+   90.0,
+   88.0,
+   75.0,
+   250.0,
+   100.0,
+   90.0,
+   100.0,
+   90.0,
+   88.0,
+   75.0,
+   250.0,
+   100.0,
+   100.0,
+   90.0,
+   88.0,
+   75.0,
+   250.0,
+   100.0
+  ],
+  "polo ralph lauren packable@willhaben": [
+   179.0
+  ],
+  "ralph lauren polo denim@willhaben": [
+   100.0
+  ],
+  "polo ralph lauren lederjacke@willhaben": [
+   600.0,
+   600.0,
+   250.0,
+   600.0,
+   600.0,
+   250.0,
+   600.0,
+   600.0,
+   250.0,
+   600.0,
+   600.0,
+   600.0
+  ],
+  "double ralph lauren rrl@willhaben": [
+   410.0
+  ],
+  "ralph lauren gillet@willhaben": [
+   99.0
+  ],
+  "gap kleid ralph lauren@willhaben": [
+   10.0
+  ],
+  "vintage lacoste collegejacke@willhaben": [
+   100.0
+  ],
+  "lacoste harrington-jacke herren beige@willhaben": [
+   79.0
+  ],
+  "lacoste bodywarmer@willhaben": [
+   85.0
+  ],
+  "lacoste strickjacke herren cardigan@willhaben": [
+   99.0
+  ],
+  "lacoste daunenwendejacke@willhaben": [
+   90.0
+  ],
+  "supreme lacoste windjacke peach@willhaben": [
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0,
+   239.0
+  ],
+  "lacoste jacke@willhaben": [
+   100.0,
+   120.0,
+   90.0
+  ],
+  "skijacke columbia titanium@willhaben": [
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0,
+   120.0
+  ],
+  "columbia herrenjacke neu@willhaben": [
+   80.0
   ]
  },
  "ph": [
-  [
-   4503416118102460291,
-   39.69,
-   "ebay:fr:v1|920248173456|0"
-  ],
-  [
-   15623168133987830926,
-   15.0,
-   "willhaben:850890341"
-  ],
-  [
-   3560329489073229446,
-   26.0,
-   "olx:ro:282045884"
-  ],
-  [
-   1116793278913,
-   40.0,
-   "olx:pt:673576312"
-  ],
-  [
-   8314173676184000797,
-   48.300000000000004,
-   "olx:ua:903594675"
-  ],
-  [
-   14118846784700441732,
-   13.020000000000001,
-   "olx:ua:859052873"
-  ],
   [
    6646456275206591199,
    17.220000000000002,
@@ -91217,6 +91534,36 @@
    2265865835755661427,
    45.0,
    "willhaben:795621945"
+  ],
+  [
+   4541683889661088531,
+   44.1,
+   "olx:ua:944659654"
+  ],
+  [
+   3705845421167554831,
+   44.1,
+   "olx:ua:944659393"
+  ],
+  [
+   292577675558784779,
+   30.87,
+   "olx:ua:916607306"
+  ],
+  [
+   10794192083455554487,
+   37.0,
+   "olx:ro:310856531"
+  ],
+  [
+   14549380886554536040,
+   16.0,
+   "olx:ro:312029424"
+  ],
+  [
+   8223057979561684857,
+   30.0,
+   "olx:ro:312935789"
   ]
  ],
  "week": [
